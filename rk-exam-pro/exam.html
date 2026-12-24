@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Exam - RK EXAM PRO</title>
+<meta name="theme-color" content="#5c0a20">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,Arial,sans-serif}
+body{background:#fff8ec;padding:12px;padding-bottom:20px;color:#222}
+.header{max-width:720px;margin:0 auto;background:#5c0a20;border:1.5px solid #d4af37;border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:10px;box-shadow:0 4px 12px rgba(92,10,32,.25);position:sticky;top:12px;z-index:10}
+.header b{font-size:14px;color:#ffd700;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{background:#ff1744;color:#fff;font-weight:800;font-size:15px;padding:8px 12px;border-radius:20px;white-space:nowrap}
+.timer.warn{background:#ff8703}
+.wrap{max-width:720px;margin:12px auto;display:flex;flex-direction:column;gap:12px}
+.qcard{background:#fffdf7;border:1px solid #f3e2c7;border-radius:16px;padding:18px;box-shadow:0 4px 12px rgba(92,10,32,.08)}
+.qcard .qno{font-size:12px;font-weight:800;color:#7a0f2b}
+.qcard h2{font-size:16px;line-height:1.5;margin:8px 0 14px}
+.opt{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;background:#fff8ec;border:2px solid #f3e2c7;border-radius:12px;padding:12px;margin:8px 0;cursor:pointer;font-size:14.5px;line-height:1.5;font-family:inherit}
+.opt.sel{background:#e8f5e9;border-color:#4caf50}
+.opt span{font-weight:800;color:#7a0f2b}
+.btnRow{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.btn{flex:1;border:0;padding:12px;border-radius:10px;font-weight:700;font-size:14px;cursor:pointer;min-width:110px}
+.bPrev{background:#eee;color:#333}.bNext{background:#7a0f2b;color:#fff}.bMark{background:#2196f3;color:#fff}.bClear{background:#fff;border:1px solid #ddd;color:#333}
+.palette{background:#fffdf7;border:1px solid #f3e2c7;border-radius:16px;padding:16px;box-shadow:0 4px 12px rgba(92,10,32,.08)}
+.palette h3{font-size:15px;margin-bottom:12px;color:#7a0f2b}
+.grid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
+.pbtn{aspect-ratio:1;border-radius:50%;border:2px solid #ddd;background:#f5f5f5;font-weight:800;font-size:13px;cursor:pointer}
+.pbtn.cur{outline:3px solid #7a0f2b;outline-offset:1px}
+.pAnswered{background:#e8f5e9;border-color:#4caf50;color:#2e7d32}
+.pNotAns{background:#fff3e0;border-color:#ff9800;color:#e65100}
+.pMarked{background:#e3f2fd;border-color:#2196f3;color:#1565c0}
+.pAnsMarked{background:#f3e5f5;border-color:#9c27b0;color:#6a1b9a}
+.legend{font-size:12.5px;color:#666;line-height:1.7;margin-top:12px}
+.submitBtn{display:block;width:100%;background:linear-gradient(180deg,#ffd700,#f5b301);color:#5c0a20;border:0;padding:15px;border-radius:12px;font-weight:900;font-size:16px;cursor:pointer;margin-top:4px}
+.modalBg{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:center;justify-content:center;padding:16px;z-index:99}
+.modal{background:#fff;border-radius:16px;padding:22px;max-width:400px;width:100%;text-align:center}
+.modal h3{font-size:18px;margin-bottom:10px}.modal p{font-size:14px;line-height:1.6;color:#555}
+.modal button{margin-top:12px;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+.mYes{background:#ff1744;color:#fff}.mNo{background:#eee;color:#333;margin-left:8px}
+.footer{max-width:720px;margin:18px auto 0;text-align:center;font-size:12px;color:#777;line-height:1.6}
+.saved{font-size:11px;color:#4caf50;font-weight:700;text-align:right}
+.errBox{background:#fff;border:2px solid #ff1744;border-radius:16px;padding:22px;text-align:center}
+.errBox h2{color:#c62828;font-size:19px}.errBox p{font-size:14px;line-height:1.7;color:#555;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="header"><b id="examTitle">RK EXAM PRO - Exam</b><span class="timer" id="timer">--:--:--</span></div>
+<div class="wrap" id="wrap">
+<div class="saved" id="savedTag">✓ Auto Saved</div>
+<div class="qcard" id="qcard"></div>
+<div class="palette">
+<h3>Question Palette</h3>
+<div class="grid" id="palette"></div>
+<div class="legend">🟢 Answered &nbsp; 🟠 Not Answered &nbsp; ⚪ Not Visited &nbsp; 🔵 Marked &nbsp; 🟣 Answered & Marked<br><span style="color:#888">RK EXAM PRO Rule: Total Score 0 కంటే తక్కువ వెళ్ళదు.</span></div>
+</div>
+<button class="submitBtn" id="submitBtn">Submit Test →</button>
+</div>
+<div class="modalBg" id="modal"><div class="modal"><h3>Submit Test?</h3><p id="modalText"></p><button class="mYes" id="confirmSubmit">Yes, Submit</button><button class="mNo" id="cancelSubmit">Cancel</button></div></div>
+<div class="footer"><b>RK EXAM PRO - Prepare. Practice. Succeed.</b><br>Powered by Ramakrishna Academy</div>
+<script>
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");}
+const p=new URLSearchParams(location.search);
+const tNameRaw=p.get("test");
+const tName=tNameRaw===null?"Demo Test":tNameRaw.slice(0,100);
+const testId=p.get("id")||"";
+function showError(title,msg,showNewBtn){
+  try{document.getElementById("timer").textContent="BLOCKED";}catch(e){}
+  try{document.getElementById("wrap").innerHTML=`<div class="errBox"><h2>⚠️ ${esc(title)}</h2><p>${esc(msg)}<br><br>Test ID: <b>${esc(testId||"-")}</b> • Test: <b>${esc(tName)}</b></p>
+  ${showNewBtn?`<button class="submitBtn" onclick="startNewAttempt()">↻ Start New Attempt</button>`:""}
+  <button class="submitBtn" style="background:#7a0f2b;color:#fff;margin-top:8px" onclick="location.href='tests.html'">← Back to Tests</button></div>`;}catch(e){}
+  throw new Error(title);
+}
+const store={
+  get(k){ try{return localStorage.getItem(k);}catch(e){ showError("Storage Unavailable","Browser Storage అందుబాటులో లేదు. Normal Browser లో Open చేయండి.",false); } },
+  set(k,v){ try{localStorage.setItem(k,v); return true;}catch(e){ showError("Storage Full / Blocked","Browser Storage నిండిపోయింది లేదా Block అయ్యింది. Answers Save అవ్వట్లేదు.",false); } },
+  remove(k){ try{localStorage.removeItem(k);}catch(e){} }
+};
+function parseIntParam(name,def,min,max){
+  const raw=p.get(name);
+  if(raw===null) return def;
+  if(raw===""||!/^[0-9]+$/.test(raw)) showError("Invalid Parameter",`URL Parameter తప్పు: ${name}=${raw}. Tests List నుండి మళ్ళీ Open చేయండి.`,false);
+  const n=Number(raw);
+  if(!Number.isFinite(n)||!Number.isInteger(n)||n<min||n>max) showError("Invalid Parameter",`URL Parameter తప్పు: ${name}=${raw}. Tests List నుండి మళ్ళీ Open చేయండి.`,false);
+  return n;
+}
+function parseFloatParam(name,def,min,max){
+  const raw=p.get(name);
+  if(raw===null) return def;
+  if(raw===""||!/^-?[0-9]+(\.[0-9]+)?$/.test(raw)) showError("Invalid Parameter",`URL Parameter తప్పు: ${name}=${raw}. Tests List నుండి మళ్ళీ Open చేయండి.`,false);
+  const n=Number(raw);
+  if(!Number.isFinite(n)||n<min||n>max) showError("Invalid Parameter",`URL Parameter తప్పు: ${name}=${raw}. Tests List నుండి మళ్ళీ Open చేయండి.`,false);
+  return n;
+}
+const totalQ=parseIntParam("q",10,1,1000);
+const totalMarks=parseIntParam("marks",10,1,1000);
+const timeMin=parseIntParam("time",10,1,600);
+const neg=parseFloatParam("neg",-0.25,-2,0);
+const per=p.get("per")===null?null:parseFloatParam("per",null,0.25,10);
+if(per!==null && Math.abs(per*totalQ-totalMarks)>0.000000001){
+  showError("Invalid Marks Configuration",`Config తప్పు: ${totalQ} × ${per} = ${per*totalQ}, కానీ Total Marks ${totalMarks}.`,false);
+}
+if(!testId || !/^[A-Za-z0-9][A-Za-z0-9\-_]{0,79}$/.test(testId)){
+  showError("Invalid Test ID","Test ID తప్పు లేదా లేదు. Ex: TG-GS-TEST-001. Tests List నుండి మళ్ళీ Open చేయండి.",false);
+}
+const testKey=testId;
+const lastKey="mcres_last_"+testKey;
+function makeAttemptId(){ return "RK-"+Date.now().toString(36).toUpperCase()+"-"+Math.floor(1000+Math.random()*9000); }
+let attemptId=""; let attemptSource="";
+const rawAttempt=p.get("attempt");
+if(rawAttempt!==null){
+  if(!/^[A-Za-z0-9_-]{1,64}$/.test(rawAttempt)) showError("Invalid Attempt ID","URL లో Attempt ID తప్పుగా ఉంది. Tests List నుండి మళ్ళీ Open చేయండి.",false);
+  attemptId=rawAttempt; attemptSource="url";
+} else {
+  const lastRaw=store.get(lastKey); let lastId="";
+  if(lastRaw){
+    try{
+      const L=JSON.parse(lastRaw);
+      if(L && typeof L==="object" && !Array.isArray(L) && L.testId===testId && L.submitted===false && typeof L.attemptId==="string" && /^[A-Za-z0-9_-]{1,64}$/.test(L.attemptId)){ lastId=L.attemptId; }
+      else { store.remove(lastKey); }
+    }catch(e){ store.remove(lastKey); }
+  }
+  if(lastId){ attemptId=lastId; attemptSource="last"; }
+  else { attemptId=makeAttemptId(); attemptSource="fresh"; }
+  const u=new URL(location.href); u.searchParams.set("attempt",attemptId); u.searchParams.set("id",testId); history.replaceState(null,"",u.toString());
+}
+const storeKey="mcres_attempt_"+testKey+"_"+attemptId;
+document.getElementById("examTitle").textContent=tName+" • "+totalQ+" Q • "+testId;
+const demo=[
+{q:"భారతదేశ రాజధాని ఏది?",o:["ముంబై","న్యూఢిల్లీ","కోల్‌కతా","చెన్నై"],a:1},
+{q:"తెలంగాణ రాష్ట్రం ఎప్పుడు ఏర్పడింది?",o:["2013","2014","2015","2016"],a:1},
+{q:"గోదావరి నది ఎక్కడ పుడుతుంది?",o:["త్రయంబకేశ్వర్","నాసిక్","అమరకంటక్","మహాబలేశ్వర్"],a:0},
+{q:"భారత జాతీయ జంతువు ఏది?",o:["ఏనుగు","సింహం","బెంగాల్ పులి","జింక"],a:2},
+{q:"Which is the largest planet?",o:["Mars","Venus","Jupiter","Saturn"],a:2},
+{q:"Water formula?",o:["CO2","H2O","O2","NaCl"],a:1},
+{q:"తెలంగాణలో ప్రసిద్ధ చార్మినార్ ఎక్కడ ఉంది?",o:["వరంగల్","హైదరాబాద్","కరీంనగర్","నిజామాబాద్"],a:1},
+{q:"2 + 2 × 3 = ?",o:["12","8","10","6"],a:1},
+{q:"Indian Constitution came into force on?",o:["15 Aug 1947","26 Jan 1950","26 Nov 1949","2 Oct 1950"],a:1},
+{q:"Which river is called Dakshina Ganga?",o:["Krishna","Kaveri","Godavari","Tungabhadra"],a:2}
+];
+const questions=[];
+for(let i=0;i<totalQ;i++){const d=demo[i%demo.length];questions.push({q:d.q+` (Q${i+1})`,o:d.o,a:d.a});}
+let loaded=null; let hasStored=false;
+let rawStored=store.get(storeKey);
+if(rawStored!==null && rawStored!==undefined){
+  hasStored=true;
+  try{ loaded=JSON.parse(rawStored); }catch(e){ showError("Corrupted Attempt Data","ఈ Attempt డేటా పాడైంది. కొత్త Attempt ప్రారంభించండి.",true); }
+}
+function validateState(s){
+  if(!s || typeof s!=="object" || Array.isArray(s)) return {ok:false,reason:"not object"};
+  if(s.attemptId!==attemptId) return {ok:false,reason:"attemptId mismatch"};
+  if(s.testId!==testId) return {ok:false,reason:"testId mismatch"};
+  if(typeof s.submitted!=="boolean") return {ok:false,reason:"submitted not boolean"};
+  if(!(s.score===null || (typeof s.score==="number" && Number.isFinite(s.score) && s.score>=0 && s.score<=totalMarks))) return {ok:false,reason:"score invalid"};
+  if(!(s.submittedAt===null || (typeof s.submittedAt==="number" && Number.isFinite(s.submittedAt) && s.submittedAt>0))) return {ok:false,reason:"submittedAt invalid"};
+  if(s.submitted===false && (s.score!==null || s.submittedAt!==null)) return {ok:false,reason:"not submitted but score present"};
+  if(s.submitted===true && (s.score===null || s.submittedAt===null)) return {ok:false,reason:"submitted but score missing"};
+  if(!Number.isInteger(s.cur)||s.cur<0||s.cur>totalQ-1) return {ok:false,reason:"cur out of range"};
+  if(!Array.isArray(s.answers)||s.answers.length!==totalQ) return {ok:false,reason:"answers length"};
+  for(const a of s.answers){ if(a!==null && !(Number.isInteger(a)&&a>=0&&a<=3)) return {ok:false,reason:"answers value invalid"}; }
+  if(!Array.isArray(s.visited)||s.visited.length!==totalQ) return {ok:false,reason:"visited length"};
+  if(!Array.isArray(s.marked)||s.marked.length!==totalQ) return {ok:false,reason:"marked length"};
+  for(const v of s.visited){ if(typeof v!=="boolean") return {ok:false,reason:"visited not boolean"}; }
+  for(const m of s.marked){ if(typeof m!=="boolean") return {ok:false,reason:"marked not boolean"}; }
+  if(!Number.isFinite(s.endTime)) return {ok:false,reason:"endTime invalid"};
+  return {ok:true};
+}
+let isNewState=false;
+if(hasStored){
+  if(!loaded || typeof loaded!=="object" || Array.isArray(loaded)) showError("Corrupted Attempt Data","ఈ Attempt డేటా సరైన రూపంలో లేదు. కొత్త Attempt ప్రారంభించండి.",true);
+  const cfgMatch = loaded.test===tName && loaded.testId===testId && loaded.totalQ===totalQ && loaded.totalMarks===totalMarks && loaded.timeMin===timeMin && loaded.neg===neg && loaded.per===per;
+  if(!cfgMatch) showError("Configuration Mismatch","Test సెట్టింగులు మారాయి. కొత్త Attempt ప్రారంభించండి.",true);
+  const v=validateState(loaded);
+  if(!v.ok) showError("Corrupted Attempt Data","ఈ Attempt డేటా పాడైంది ("+v.reason+"). కొత్త Attempt ప్రారంభించండి.",true);
+} else {
+  if(attemptSource!=="fresh") showError("Attempt Data Missing","ఈ Attempt డేటా కనిపించడం లేదు. కొత్త Attempt ప్రారంభించండి.",true);
+  loaded={attemptId,testId,test:tName,totalQ,totalMarks,timeMin,neg,per,answers:new Array(totalQ).fill(null),visited:new Array(totalQ).fill(false),marked:new Array(totalQ).fill(false),cur:0,endTime:Date.now()+timeMin*60*1000,submitted:false,score:null,submittedAt:null};
+  loaded.visited[0]=true; isNewState=true;
+}
+let cur=loaded.cur, answers=loaded.answers, visited=loaded.visited, marked=loaded.marked, endTime=loaded.endTime, submitted=loaded.submitted;
+let state=loaded;
+function saveState(){
+  state.cur=cur; state.answers=answers; state.visited=visited; state.marked=marked; state.endTime=endTime; state.submitted=submitted;
+  store.set(storeKey,JSON.stringify(state));
+  store.set(lastKey,JSON.stringify({attemptId,submitted,testId}));
+  const tag=document.getElementById("savedTag"); if(tag) tag.textContent="✓ Auto Saved • "+new Date().toLocaleTimeString("en-IN");
+}
+if(isNewState){ saveState(); }
+function status(i){
+if(marked[i]&&answers[i]!==null) return "pAnsMarked";
+if(marked[i]) return "pMarked";
+if(answers[i]!==null) return "pAnswered";
+if(visited[i]) return "pNotAns";
+return "";
+}
+function renderQ(){
+const q=questions[cur];
+document.getElementById("qcard").innerHTML=`
+<div class="qno">Question ${cur+1} of ${totalQ} • ${esc(testId)} • Attempt: ${esc(attemptId)}</div>
+<h2>${esc(q.q)}</h2>
+${q.o.map((opt,i)=>`<button class="opt ${answers[cur]===i?"sel":""}" onclick="selectOpt(${i})"><span>${"ABCD"[i]}.</span> ${esc(opt)}</button>`).join("")}
+<div class="btnRow">
+<button class="btn bPrev" onclick="goPrev()">← Previous</button>
+<button class="btn bMark" onclick="toggleMark()">${marked[cur]?"Unmark":"Mark for Review"} ★</button>
+<button class="btn bClear" onclick="clearAns()">Clear</button>
+<button class="btn bNext" onclick="goNext()">Next →</button>
+</div>`;
+renderPalette();
+}
+function renderPalette(){
+document.getElementById("palette").innerHTML=questions.map((_,i)=>`<button class="pbtn ${status(i)} ${i===cur?"cur":""}" onclick="jump(${i})">${i+1}</button>`).join("");
+}
+function selectOpt(i){answers[cur]=i;saveState();renderQ();}
+function clearAns(){answers[cur]=null;saveState();renderQ();}
+function toggleMark(){marked[cur]=!marked[cur];saveState();renderQ();}
+function goPrev(){if(cur>0){cur--;visited[cur]=true;saveState();renderQ();}}
+function goNext(){if(cur<totalQ-1){cur++;visited[cur]=true;saveState();renderQ();}}
+function jump(i){cur=i;visited[i]=true;saveState();renderQ();}
+function counts(){
+let a=0,na=0,nv=0,m=0,am=0;
+for(let i=0;i<totalQ;i++){const s=status(i);if(s==="pAnsMarked")am++; else if(s==="pMarked")m++; else if(s==="pAnswered")a++; else if(s==="pNotAns")na++; else nv++;}
+return {a,na,nv,m,am};
+}
+function calcScore(){
+let correct=0,wrong=0,attempted=0;
+let perMark=per!==null?per:(totalMarks/totalQ);
+questions.forEach((q,i)=>{if(answers[i]!==null){attempted++;if(answers[i]===q.a)correct++;else wrong++;}});
+let raw=correct*perMark + wrong*neg;
+let score=Math.max(0,Math.round(raw*100)/100);
+return {correct,wrong,attempted,score,perMark};
+}
+function showResult(){
+  const r=calcScore();
+  if(submitted && typeof state.score==="number" && Math.abs(state.score-r.score)>0.000000001){
+    showError("Score Mismatch","Stored Score మరియు Recalculated Score సరిపోవట్లేదు.",true); return;
+  }
+  const finalScore=submitted ? state.score : r.score;
+  try{ localStorage.setItem("mcres_last_result", JSON.stringify({id:testId,test:tName,q:totalQ,marks:totalMarks,time:timeMin,correct:r.correct,wrong:r.wrong,score:finalScore,neg:neg,per:per})); }catch(e){}
+  const u=`results.html?id=${encodeURIComponent(testId)}&test=${encodeURIComponent(tName)}&q=${totalQ}&marks=${totalMarks}&time=${timeMin}&correct=${r.correct}&wrong=${r.wrong}&score=${encodeURIComponent(finalScore)}&neg=${encodeURIComponent(neg)}` + (per!==null ? `&per=${encodeURIComponent(per)}` : ``);
+  location.href=u;
+}
+function startNewAttempt(){
+  const newId=makeAttemptId();
+  const newKey="mcres_attempt_"+testKey+"_"+newId;
+  const newState={attemptId:newId,testId,test:tName,totalQ,totalMarks,timeMin,neg,per,answers:new Array(totalQ).fill(null),visited:new Array(totalQ).fill(false),marked:new Array(totalQ).fill(false),cur:0,endTime:Date.now()+timeMin*60*1000,submitted:false,score:null,submittedAt:null};
+  newState.visited[0]=true;
+  store.set(newKey,JSON.stringify(newState));
+  store.set(lastKey,JSON.stringify({attemptId:newId,submitted:false,testId}));
+  const u=new URL(location.href); u.searchParams.set("attempt",newId); u.searchParams.set("id",testId); location.href=u.toString();
+}
+let timerInterval=null;
+function tick(){
+if(submitted) return;
+const left=endTime-Date.now();
+if(left<=0){doSubmit();return;}
+const h=Math.floor(left/3600000),m=Math.floor(left%3600000/60000),s=Math.floor(left%60000/1000);
+const t=document.getElementById("timer");
+t.textContent=`${String(h).padStart(2,"0")}:${String(m).padStart(2,"0")}:${String(s).padStart(2,"0")}`;
+t.classList.toggle("warn",left<5*60*1000);
+}
+function doSubmit(){
+if(submitted) return;
+submitted=true;
+if(timerInterval!==null){ clearInterval(timerInterval); timerInterval=null; }
+try{document.getElementById("modal").style.display="none";}catch(e){}
+const r=calcScore();
+state.submitted=true; state.score=r.score; state.submittedAt=Date.now();
+saveState();
+try{ localStorage.setItem("mcres_last_result", JSON.stringify({id:testId,test:tName,q:totalQ,marks:totalMarks,time:timeMin,correct:r.correct,wrong:r.wrong,score:r.score,neg:neg,per:per})); }catch(e){}
+showResult();
+}
+if(submitted){showResult();}
+else if(endTime<=Date.now()){ doSubmit(); }
+else{
+  renderQ(); tick(); timerInterval=setInterval(tick,1000);
+  document.getElementById("submitBtn").addEventListener("click",()=>{
+    const c=counts();
+    document.getElementById("modalText").textContent=`Answered: ${c.a+c.am} • Not Answered: ${c.na} • Not Visited: ${c.nv} • Marked: ${c.m+c.am}. Are you sure?`;
+    document.getElementById("modal").style.display="flex";
+  });
+  document.getElementById("cancelSubmit").addEventListener("click",()=>{document.getElementById("modal").style.display="none";});
+  document.getElementById("confirmSubmit").addEventListener("click",()=>{document.getElementById("modal").style.display="none";doSubmit();});
+}
+window.addEventListener("beforeunload",()=>{if(!submitted) saveState();});
+</script>
+</body>
+</html>
