@@ -25,10 +25,13 @@ h1{font-family:"Fraunces",serif;color:#7a0f2b;font-size:30px;text-align:center;m
 .sub{text-align:center;color:#78716c;font-size:13px;font-weight:700;margin-bottom:16px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .card{background:#fffdf7;border:1px solid #f3e2c7;border-radius:16px;padding:16px 10px 12px;text-align:center;box-shadow:0 6px 16px rgba(92,10,32,.07)}
+.card.live{border:2px solid #d4af37}
 .card .ic{width:52px;height:52px;margin:0 auto;background:#fef3c7;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px}
 .card b{display:block;color:#7a0f2b;font-family:"Fraunces",serif;margin:9px 0 4px;font-size:16px;line-height:1.25}
 .card span{font-size:11px;color:#44403c;font-weight:700}
 .view{display:block;background:linear-gradient(180deg,#a3163f,#5c0a20);color:#fff;font-weight:800;font-size:13px;padding:8px;border-radius:99px;margin-top:12px}
+.view.free{background:linear-gradient(180deg,#ffd700,#f5b301);color:#5c0a20;font-weight:900}
+.view.soon{background:#e7e5e4;color:#78716c}
 .strip{margin-top:16px;background:#5c0a20;color:#fff;border-radius:12px;display:flex;justify-content:space-around;text-align:center;padding:13px 4px;font-size:12px;font-weight:800}
 .nav{position:fixed;left:0;right:0;bottom:0;background:#5c0a20;display:flex;justify-content:space-around;padding:9px 0 11px;z-index:99}
 .nav a{color:#ffe9ae;font-size:11px;font-weight:800;text-align:center;padding:4px 12px;border-radius:12px}
@@ -49,24 +52,24 @@ h1{font-family:"Fraunces",serif;color:#7a0f2b;font-size:30px;text-align:center;m
 <div class="sub">Test Series &amp; Grand Tests Only</div>
 
 <div class="grid">
-<div class="card"><div class="ic">📖</div><b>TGPSC General Studies</b><span>Test Series • Grand Tests</span><a class="view" href="#">View Tests →</a></div>
-<div class="card"><div class="ic">⛏️</div><b>TGPSC Geologist</b><span>Test Series • Grand Tests</span><a class="view" href="#">View Tests →</a></div>
-<div class="card"><div class="ic">🏛️</div><b>TGPSC Group 1 Prelims</b><span>Test Series • Grand Tests</span><a class="view" href="#">View Tests →</a></div>
-<div class="card"><div class="ic">🏛️</div><b>TGPSC Group 2</b><span>Test Series • Grand Tests</span><a class="view" href="#">View Tests →</a></div>
-<div class="card"><div class="ic">🏛️</div><b>TGPSC Group 3</b><span>Test Series • Grand Tests</span><a class="view" href="#">View Tests →</a></div>
-<div class="card"><div class="ic">🏛️</div><b>TGPSC Group 4</b><span>Test Series • Grand Tests</span><a class="view" href="#">View Tests →</a></div>
-<div class="card"><div class="ic">🎓</div><b>DSC / TET / Gurukul</b><span>Test Series • Grand Tests</span><a class="view" href="#">View Tests →</a></div>
-<div class="card"><div class="ic">👨‍🏫</div><b>JL / DL</b><span>Test Series • Grand Tests</span><a class="view" href="#">View Tests →</a></div>
+<div class="card live"><div class="ic">📖</div><b>TGPSC General Studies</b><span>Free Demo • 25 Questions • 30 Min</span><a class="view free" href="test-instructions.html?id=TG-GS-DEMO-001&test=TGPSC%20General%20Studies%20Demo%20Test&q=25&marks=25&time=30&neg=0&per=1">Start Free Demo →</a></div>
+<div class="card"><div class="ic">⛏️</div><b>TGPSC Geologist</b><span>Test Series • Grand Tests</span><a class="view soon" href="#" onclick="return false">Coming Soon</a></div>
+<div class="card"><div class="ic">🏛️</div><b>TGPSC Group 1 Prelims</b><span>Test Series • Grand Tests</span><a class="view soon" href="#" onclick="return false">Coming Soon</a></div>
+<div class="card"><div class="ic">🏛️</div><b>TGPSC Group 2</b><span>Test Series • Grand Tests</span><a class="view soon" href="#" onclick="return false">Coming Soon</a></div>
+<div class="card"><div class="ic">🏛️</div><b>TGPSC Group 3</b><span>Test Series • Grand Tests</span><a class="view soon" href="#" onclick="return false">Coming Soon</a></div>
+<div class="card"><div class="ic">🏛️</div><b>TGPSC Group 4</b><span>Test Series • Grand Tests</span><a class="view soon" href="#" onclick="return false">Coming Soon</a></div>
+<div class="card"><div class="ic">🎓</div><b>DSC / TET / Gurukul</b><span>Test Series • Grand Tests</span><a class="view soon" href="#" onclick="return false">Coming Soon</a></div>
+<div class="card"><div class="ic">👨‍🏫</div><b>JL / DL</b><span>Test Series • Grand Tests</span><a class="view soon" href="#" onclick="return false">Coming Soon</a></div>
 </div>
 
 <div class="strip"><div>🎓 Expert Faculty</div><div>📖 Grand Tests</div><div>📈 Regular Tests</div></div>
 </div>
 
 <nav class="nav">
-<a href="/rk-exam-pro/"><span class="ic">🏠</span>Home</a>
-<a class="on" href="/rk-exam-pro/tests.html"><span class="ic">📋</span>Test Series</a>
-<a href="#"><span class="ic">📝</span>My Tests</a>
-<a href="/"><span class="ic">👤</span>Profile</a>
+<a href="index.html"><span class="ic">🏠</span>Home</a>
+<a class="on" href="tests.html"><span class="ic">📋</span>Test Series</a>
+<a href="results.html"><span class="ic">📝</span>My Tests</a>
+<a href="profile.html"><span class="ic">👤</span>Profile</a>
 </nav>
 </body>
 </html>
