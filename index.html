@@ -3,340 +3,366 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MCRES - Mallaiah Center for River & Earth Sciences, India</title>
-<meta name="description" content="Mallaiah Center for River & Earth Sciences (MCRES), an independent non-governmental initiative based in Hyderabad, Telangana, working across India in river systems, geology, geography, hydrology and environmental sciences.">
+<title>MCRES | Mallaiah Center for River & Earth Sciences, India</title>
+<meta name="description" content="Mallaiah Center for River & Earth Sciences (MCRES) is an independent, non-governmental research initiative based in Hyderabad, Telangana, working across India on rivers, earth systems, environmental sciences and geospatial research.">
+<meta name="keywords" content="MCRES, Mallaiah Center for River and Earth Sciences, River Systems, Earth Sciences, Geology, Geography, Environmental Science, GIS, Musi River, Telangana">
 <meta name="author" content="Dr. Ramakrishna Manimadde">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://mcres.in/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="MCRES - Mallaiah Center for River & Earth Sciences">
+<meta property="og:title" content="MCRES | Mallaiah Center for River & Earth Sciences">
 <meta property="og:description" content="Exploring Rivers • Decoding Earth • Advancing Science">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://mcres.in/">
 <meta property="og:image" content="https://mcres.in/founder.jpg">
+<meta name="theme-color" content="#102b3f">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Mallaiah Center for River & Earth Sciences (MCRES)","url":"https://mcres.in","founder":{"@type":"Person","name":"Dr. Ramakrishna Manimadde","jobTitle":"Founder & Director","url":"https://mcres.in/founder-director/"}}
+{"@context":"https://schema.org","@type":"Organization","name":"Mallaiah Center for River & Earth Sciences (MCRES)","url":"https://mcres.in","logo":"https://mcres.in/IMG-20261114-WA4304.jpg","founder":{"@type":"Person","name":"Dr. Ramakrishna Manimadde","jobTitle":"Founder & Director","url":"https://mcres.in/founder-director/"},"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"}}
 </script>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Noto+Sans+Telugu:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Noto+Sans+Telugu:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
+:root{--navy:#102b3f;--teal:#168b83;--teal-dark:#0e716b;--gold:#c9a227;--text:#263746;--muted:#687986;--light:#f4f7f8;--white:#fff;--border:#e1e8eb;--shadow:0 8px 28px rgba(16,43,63,.08)}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:"Plus Jakarta Sans",sans-serif;background:#fffaf5;color:#292524;overflow-x:hidden}
-a{text-decoration:none}
-.header{position:sticky;top:0;z-index:99;background:linear-gradient(90deg,#fff7ed 0%,#ffedd5 15%,#fed7aa 30%,#fbcfe8 55%,#ddd6fe 80%,#bfdbfe 100%);border-bottom:3px solid transparent;border-image:linear-gradient(90deg,#f97316,#ec4899,#8b5cf6,#06b6d4,#f97316) 1;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px;box-shadow:0 8px 25px rgba(236,72,153,.22);width:100%}
-.logo{display:flex;align-items:center;gap:8px;min-width:0;flex:1}
-.logo-img{width:58px;height:58px;min-width:58px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #ffd700,0 0 18px rgba(249,115,22,.6);clip-path:circle(46% at 50% 50%);transform:scale(1.06)}
-.logo-text{font-family:"Fraunces";font-weight:900;line-height:1}
-.logo-text .hm1{font-size:23px;white-space:nowrap}
-.h1{color:#ea580c}.h2{color:#db2777}.h3{color:#7c3aed}.h4{color:#059669}.h5{color:#0284c7}
-.logo-text .hsub{font-size:10.5px;font-weight:900;white-space:nowrap;display:block;margin-top:5px;line-height:1.45}
-.s1{color:#ea580c}.s2{color:#db2777}.s4{color:#059669}.s5{color:#0284c7}
-.nav{display:flex;gap:7px;align-items:center}
-.nav a{font-size:12px;font-weight:800;padding:8px 11px;border-radius:99px;white-space:nowrap;box-shadow:0 3px 0 rgba(0,0,0,.15),0 6px 12px rgba(0,0,0,.12);color:#fff}
-.nav a.home{background:linear-gradient(180deg,#fb923c,#f97316)}
-.nav a.about{background:linear-gradient(180deg,#a78bfa,#8b5cf6)}
-.nav a.research{background:linear-gradient(180deg,#10b981,#059669)}
-.nav a.founder{background:linear-gradient(180deg,#f472b6,#db2777)}
-.nav a.infodesk{background:linear-gradient(180deg,#3b82f6,#1d4ed8)}
-.nav a.rkexampro{background:linear-gradient(180deg,#7a0f2b,#5c0a20);color:#ffd700;border:1px solid #ffd700}
-.nav a.contact{background:linear-gradient(180deg,#38bdf8,#0ea5e9)}
-.hamburger{display:none;font-size:28px;cursor:pointer;background:linear-gradient(180deg,#fff,#ffedd5);border:2px solid #f97316;border-radius:12px;color:#ea580c;padding:1px 9px;box-shadow:0 4px 0 #ea580c;min-width:44px}
-.mob-menu{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:linear-gradient(180deg,#fff7ed,#fce7f3,#ddd6fe);z-index:200;padding:30px;overflow-y:auto}
-.mob-menu a{display:block;color:#7c2d12;padding:16px 0;border-bottom:1px solid rgba(124,45,18,.1);font-size:18px;font-weight:700}
-.mob-menu .close{position:absolute;top:20px;right:20px;font-size:28px;background:none;border:none;color:#7c2d12;cursor:pointer}
-.hero{position:relative;background:linear-gradient(105deg,#2a1445 0%,#3b1f5a 25%,#7c2d5f 50%,#c2416a 75%,#1e293b 100%);display:grid;grid-template-columns:48% 52%;min-height:82vh;overflow:hidden}
-.h-left{padding:56px 28px 56px 24px;z-index:3;display:flex;flex-direction:column;justify-content:center;min-width:0}
-.badge{display:inline-block;border:1px solid rgba(253,224,71,.35);color:#fde68a;font-size:10.5px;line-height:1.6;padding:8px 14px;border-radius:14px;margin-bottom:18px;background:rgba(251,146,60,.15);width:fit-content}
-.org-name{font-family:"Fraunces";font-size:48px;line-height:1;font-weight:900;color:#ffd700;text-shadow:0 2px 0 #7a5a00,0 4px 0 #5a4200,0 6px 0 #3d2d00,0 12px 20px rgba(0,0,0,.65)}
-.org-full{font-size:30px;font-weight:900;line-height:1.35;margin:14px 0 6px}
-.o1{color:#ffd700}.o2{color:#7ee8ff}.o3{color:#ff9ec6}.o4{color:#b5ff9e}.o5{color:#fff}.o6{color:#ffd700}
-.telugu-meaning{font-family:"Noto Sans Telugu",sans-serif;font-size:19px;font-weight:800;line-height:1.6;margin:2px 0 10px}
-.tm1{color:#ffd700}.tm2{color:#7ee8ff}.tm3{color:#ff9ec6}.tm4{color:#b5ff9e}.tm5{color:#fff}
-.founder{display:inline-block;margin:6px 0 14px;background:linear-gradient(180deg,#8b4513,#6b2d0a 55%,#4a1e05);border:2px solid #ffcc70;padding:10px 16px;border-radius:18px;font-size:11.5px;font-weight:900;line-height:1.7;text-align:center;max-width:94%;width:fit-content}
-.f1{color:#ffe9ae}.f2{color:#7ee8ff}.f3{color:#ff9ec6}.f4{color:#ffcc70}
-.f-te{font-family:"Noto Sans Telugu",sans-serif;display:block;margin-top:6px;padding-top:6px;border-top:1px solid rgba(255,204,112,.4);font-size:13px}
-.founder-link{display:inline-block;margin:0 0 14px;background:#fff;color:#7c2d12;padding:10px 18px;border-radius:99px;font-weight:800;font-size:12.5px;box-shadow:0 4px 0 #e6a800;width:fit-content}
-.sub{color:#fed7aa;font-size:14px;font-weight:600;margin:8px 0 12px}
-.location-pill{display:inline-flex;gap:5px;margin:2px 0 6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:99px;font-size:12px;font-weight:800;color:#fff;width:fit-content}
+body{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:var(--text);background:var(--white);line-height:1.7}
+a{text-decoration:none;color:inherit}
+.container{width:min(1140px,92%);margin:auto}
+header{background:var(--white);border-bottom:3px solid var(--teal);position:sticky;top:0;z-index:1000}
+.navbar{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:6px 0}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand img{width:72px;height:72px;min-width:72px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid var(--gold);box-shadow:0 4px 14px rgba(16,43,63,.25)}
+.brand-text{line-height:1.25}
+.brand-text h1{color:var(--navy);font-size:24px;letter-spacing:1px}
+.brand-text p{color:var(--muted);font-size:10px;font-weight:700;letter-spacing:1.1px;margin-top:4px;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:20px}
+.nav-links a{font-size:13px;font-weight:700;color:var(--navy);white-space:nowrap}
+.nav-links a:hover{color:var(--teal)}
+.nav-links .academy-link{background:linear-gradient(180deg,#7a0f2b,#5c0a20);color:#ffd700;padding:9px 14px;border-radius:5px;border:1px solid var(--gold)}
+.menu-toggle{display:none;background:none;border:none;color:var(--navy);font-size:30px;cursor:pointer;min-width:44px}
+.hero{background:linear-gradient(110deg,rgba(9,35,53,.97),rgba(17,76,83,.88)),url("https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2070&auto=format&fit=crop");background-size:cover;background-position:center;color:var(--white);padding:95px 0 90px}
+.hero-content{max-width:800px}
+.hero-label{display:inline-block;color:#b9e4df;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:18px}
+.hero h2{font-size:clamp(34px,5vw,54px);line-height:1.18;margin-bottom:16px}
+.hero h2 span{color:#78c9bf}
+.tagline{color:#b9e4df;font-size:14px;font-weight:700;letter-spacing:1.3px;margin-bottom:8px}
+.telugu-name{font-family:"Noto Sans Telugu",sans-serif;color:#ffe9ae;font-size:17px;font-weight:800;margin-bottom:18px}
+.hero-description{max-width:680px;font-size:17px;color:#e0e9ed;margin-bottom:22px}
+.location-pill{display:inline-flex;gap:6px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);padding:8px 15px;border-radius:99px;font-size:12.5px;font-weight:700;margin-bottom:10px}
 .location-pill b{color:#fde68a}
-.location-pill-te{font-family:"Noto Sans Telugu",sans-serif;display:inline-flex;margin:0 0 14px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:99px;font-size:13.5px;font-weight:800;color:#ffe9ae;width:fit-content}
-.desc{color:#e8d5e8;font-size:13.5px;line-height:1.7;max-width:480px;margin-bottom:22px}
-.be{background:linear-gradient(180deg,#fbbf24,#f97316);color:#fff;padding:13px 24px;border-radius:99px;font-weight:800;font-size:13px;box-shadow:0 6px 0 #9a3412;display:inline-block}
-.be2{background:linear-gradient(180deg,#fff,#ffedd5);color:#7c2d12;padding:13px 24px;border-radius:99px;font-weight:800;font-size:13px;box-shadow:0 6px 0 #e6a800;display:inline-block;margin-left:8px}
-.hero-stats{display:flex;gap:10px;margin-top:22px}
-.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:10px 12px;text-align:center;flex:1}
-.hero-stats b{color:#ffd700;font-size:18px;display:block}
-.hero-stats span{color:#fff;font-size:10px;font-weight:700}
-.h-right{position:relative;min-height:380px}
-.h-right img{width:100%;height:100%;object-fit:cover;display:block}
-.float-card{position:absolute;z-index:5;background:rgba(255,255,255,.95);border-radius:14px;padding:10px 14px;box-shadow:0 12px 25px rgba(0,0,0,.25);font-size:12px;font-weight:800;color:#7c2d12}
-.strip{background:#fff;display:flex;max-width:1100px;margin:0 auto;padding:18px 20px;gap:16px}
-.strip div{flex:1;display:flex;gap:10px}
-.strip b{font-size:14px;display:block}.strip span{font-size:12px;color:#78716c}
-.sec{padding:54px 20px;max-width:1100px;margin:0 auto}
-.eyebrow{text-align:center;font-size:11px;letter-spacing:1.5px;font-weight:800;color:#db2777;text-transform:uppercase}
-.sec h2{text-align:center;font-family:"Fraunces";font-size:30px;color:#7c2d12;margin:8px 0}
-.sec .sh{text-align:center;color:#9a3412;font-size:13px;margin-bottom:28px}
-.grid4{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.card{border-radius:18px;padding:22px;background:#fff;box-shadow:0 10px 30px rgba(251,113,133,.12);border:1px solid #ffe4e6}
-.ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:20px;margin-bottom:12px;background:linear-gradient(135deg,#f97316,#ec4899)}
-.card h3{font-size:16px;color:#7c2d12;margin-bottom:8px}
-.card p{font-size:13px;color:#57534e;line-height:1.65}
-.telugu-small{font-family:"Noto Sans Telugu",sans-serif;font-size:12.5px;font-weight:700;line-height:1.6;color:#57534e;margin-top:6px}
-.about-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:24px;align-items:center}
-.about-wrap h2{text-align:left;color:#1c1917;line-height:1.2}
-.about-wrap p{font-size:13.5px;color:#57534e;line-height:1.75;margin-top:12px}
-.about-box{background:#fff7ed;border:1px solid #fed7aa;border-radius:18px;padding:22px;text-align:center}
-.about-logo{width:150px;height:150px;border-radius:50%;object-fit:cover;clip-path:circle(46% at 50% 50%);transform:scale(1.06)}
-.about-box b{font-family:"Fraunces";font-size:18px;color:#7c2d12;display:block;margin:12px 0 8px}
-.two-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.proj{background:#fff;border:1px solid #ffe4e6;border-radius:18px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
-.proj .tag{font-size:10px;font-weight:800;letter-spacing:.8px;color:#db2777;text-transform:uppercase}
-.proj h3{font-size:17px;margin:8px 0;line-height:1.4}
-.proj p{font-size:13px;color:#57534e;line-height:1.65}
-.exam-section{background:linear-gradient(125deg,#260d28,#5c0a20,#7a1638);color:#fff;border-radius:22px;padding:30px;border:1px solid #b77932}
-.exam-label{color:#ffd700;font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
-.exam-section h2{text-align:left;color:#ffd700;font-size:30px;margin:10px 0}
-.exam-section p{font-size:13.5px;color:#f8e8e8;line-height:1.75;max-width:720px}
-.exam-btn{display:inline-block;margin-top:20px;background:linear-gradient(180deg,#ffd700,#f59e0b);color:#4a1020;padding:12px 24px;border-radius:99px;font-weight:900;font-size:13px;box-shadow:0 5px 0 #a16207}
-.exam-note{margin-top:17px;padding-top:14px;border-top:1px solid rgba(255,255,255,.2);color:#fbd5d5;font-size:11.5px;line-height:1.7}
-.light-card{background:#eff6ff;border:2px solid #bfdbfe;border-radius:20px;padding:28px;box-shadow:0 10px 0 #93c5fd}
-.light-card .eyebrow{color:#1d4ed8;text-align:left}
-.light-card h2{color:#1e3a8a;text-align:left}
-.info-item{display:flex;gap:12px;margin-top:16px}
-.info-item b{font-size:14px;display:block}.info-item p{font-size:12.5px;color:#475569;line-height:1.6}
-.info-item .ic{width:36px;height:36px;min-width:36px;border-radius:10px;background:#dbeafe;display:grid;place-items:center}
-.contact-sec{background:linear-gradient(135deg,#1e293b,#7c2d5f);color:#fff;text-align:center;padding:48px 20px;border-radius:20px}
-.contact-sec h2{color:#fff}
-.contact-sec p{font-size:13px;color:#e7d6d6;margin:10px auto 18px;max-width:600px;line-height:1.7}
-.btn-white{background:#fff;color:#7c2d12;padding:12px 22px;border-radius:99px;font-weight:800;font-size:13px;display:inline-block;box-shadow:0 5px 0 #e6a800}
-footer{background:#14082a;color:#d6d3d1;padding:40px 20px 20px;margin-top:40px}
-.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px;max-width:1100px;margin:0 auto}
-.foot h3{color:#fff;font-family:"Fraunces";font-size:20px}
-.foot p{font-size:12.5px;line-height:1.7;margin-top:10px;color:#a8a29e}
-.foot b{color:#fff;font-size:13px;display:block;margin-bottom:10px}
-.foot a{display:block;color:#d6d3d1;font-size:13px;margin-bottom:8px}
-.foot-logo{width:88px;height:88px;border-radius:50%;object-fit:cover;clip-path:circle(46% at 50% 50%);transform:scale(1.06)}
-.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:26px;padding-top:16px;text-align:center;font-size:11.5px;color:#a8a29e}
-@media(max-width:1100px){.nav{display:none}.hamburger{display:block}}
-@media(max-width:900px){
-.logo-img{width:52px;height:52px;min-width:52px}
-.logo-text .hm1{font-size:20px}.logo-text .hsub{font-size:9.5px}
-.hero{grid-template-columns:1fr;min-height:auto}
-.h-left{order:1;padding:30px 18px 32px}
-.h-right{order:2;height:280px;min-height:280px}
-.org-name{font-size:40px}.org-full{font-size:26px}.telugu-meaning{font-size:17px}
-.strip{flex-direction:column}
-.grid4,.about-wrap,.two-grid,.foot{grid-template-columns:1fr}
-.sec{padding:40px 16px}.float-card{display:none}
-.exam-section{padding:24px 20px}.exam-section h2{font-size:26px}
+.location-pill-te{font-family:"Noto Sans Telugu",sans-serif;display:inline-flex;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);padding:7px 15px;border-radius:99px;font-size:13.5px;font-weight:800;color:#ffe9ae;margin:0 0 28px 8px}
+.hero-buttons{display:flex;flex-wrap:wrap;gap:13px}
+.btn{display:inline-block;padding:12px 23px;border-radius:5px;font-size:14px;font-weight:700}
+.btn-primary{background:var(--teal);color:var(--white)}
+.btn-primary:hover{background:var(--teal-dark)}
+.btn-outline{border:1px solid rgba(255,255,255,.65);color:var(--white)}
+.btn-outline:hover{background:var(--white);color:var(--navy)}
+section{padding:76px 0}
+.section-heading{text-align:center;margin-bottom:42px}
+.eyebrow{color:var(--teal);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:2px}
+.section-heading h2{color:var(--navy);font-size:30px;margin:8px 0 12px}
+.section-heading p{color:var(--muted);max-width:680px;margin:auto;font-size:15px}
+.focus-section,.initiatives-section,.info-section{background:var(--light)}
+.focus-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.focus-card{background:var(--white);padding:28px 22px;border:1px solid var(--border);border-radius:8px}
+.focus-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b6d8d4}
+.focus-icon{font-size:30px;margin-bottom:15px}
+.focus-card h3{font-size:17px;color:var(--navy);margin-bottom:10px;line-height:1.4}
+.focus-card p{font-size:13px;color:var(--muted)}
+.telugu-small{font-family:"Noto Sans Telugu",sans-serif;font-size:12.5px;font-weight:700;color:var(--teal-dark);margin-top:10px}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}
+.about-content h2{color:var(--navy);font-size:30px;margin:8px 0 20px}
+.about-content p{color:var(--muted);font-size:15px;margin-bottom:15px}
+.about-highlight{background:var(--light);border-left:4px solid var(--teal);padding:27px;border-radius:5px;text-align:center}
+.about-logo{width:170px;height:170px;border-radius:50%;object-fit:cover;background:#fff;border:4px solid var(--gold);box-shadow:0 8px 22px rgba(16,43,63,.18);margin-bottom:18px}
+.about-highlight h3{color:var(--navy);font-size:19px;margin-bottom:12px;text-align:left}
+.about-highlight p{color:var(--muted);font-size:14px;text-align:left}
+.initiative-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.initiative-card{background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.initiative-top{background:var(--navy);padding:22px;color:var(--white)}
+.initiative-top span{color:#9edbd3;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
+.initiative-top h3{font-size:19px;margin-top:8px;line-height:1.4}
+.initiative-body{padding:22px;flex:1}
+.project-code{display:inline-block;color:var(--teal-dark);background:#e7f4f2;padding:5px 11px;border-radius:4px;font-size:12px;font-weight:800;margin-bottom:15px}
+.initiative-body p{color:var(--muted);font-size:14px}
+.founder-grid{display:grid;grid-template-columns:280px 1fr;gap:45px;align-items:center}
+.founder-image{width:100%;max-width:280px;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:8px;box-shadow:var(--shadow)}
+.founder-content h2{font-size:29px;color:var(--navy);margin-bottom:5px}
+.founder-te{font-family:"Noto Sans Telugu",sans-serif;color:var(--navy);font-size:16px;font-weight:800;margin-bottom:6px}
+.founder-role{color:var(--teal-dark);font-size:14px;font-weight:800;margin-bottom:20px}
+.founder-content p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.academy-section{background:linear-gradient(125deg,#260d28,#5c0a20,#7a1638);color:var(--white);padding:65px 0}
+.academy-content{max-width:850px;margin:auto;text-align:center}
+.academy-content .eyebrow{color:#ffd700}
+.academy-content h2{font-size:30px;margin:10px 0 5px;color:#ffd700}
+.academy-content h3{color:#fff;font-size:18px;margin-bottom:18px}
+.academy-content p{color:#f3e2e2;font-size:15px;margin-bottom:15px}
+.academy-tagline{color:#ffd700!important;font-weight:800;letter-spacing:1.5px}
+.academy-content .btn{margin-top:12px;background:linear-gradient(180deg,#ffd700,#f59e0b);color:#4a1020}
+.info-box{max-width:800px;margin:auto;text-align:center;background:var(--white);border:1px solid var(--border);padding:35px;border-radius:8px}
+.info-box h3{color:var(--navy);font-size:22px;margin-bottom:12px}
+.info-box p{color:var(--muted);font-size:14px;margin-bottom:20px}
+.contact-content{max-width:700px;margin:auto;text-align:center}
+.contact-content h2{color:var(--navy);font-size:29px;margin:8px 0 15px}
+.contact-content p{color:var(--muted);font-size:15px;margin-bottom:12px}
+footer{background:#0a2030;color:#c6d3da;padding:38px 0;text-align:center}
+.footer-logo{width:104px;height:104px;border-radius:50%;object-fit:cover;background:#fff;border:4px solid var(--gold);box-shadow:0 8px 22px rgba(0,0,0,.35);margin-bottom:14px}
+.footer-brand{color:var(--white);font-size:21px;font-weight:800;letter-spacing:1px;margin-bottom:7px}
+footer p{font-size:12px;margin-bottom:8px}
+.footer-te{font-family:"Noto Sans Telugu",sans-serif;color:#ffe9ae;font-size:13px}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:18px;margin:15px 0}
+.footer-links a{font-size:12px;color:#d7e2e7}
+.copyright{color:#91a5b1;margin-top:15px}
+@media(max-width:1100px){
+.menu-toggle{display:block}
+.nav-links{display:none;position:absolute;top:92px;left:0;right:0;background:var(--white);padding:18px 5%;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--border);box-shadow:var(--shadow)}
+.nav-links.active{display:flex}
+.nav-links a{padding:12px 5px;font-size:14px;border-bottom:1px solid var(--border)}
+.nav-links .academy-link{margin-top:10px;text-align:center}
+.focus-grid{grid-template-columns:repeat(2,1fr)}
+.initiative-grid{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+.navbar{min-height:82px}
+.brand img{width:60px;height:60px;min-width:60px}
+.brand-text h1{font-size:20px}.brand-text p{font-size:8px}
+.nav-links{top:82px}
+.hero{padding:70px 0}
+.hero-description{font-size:15px}
+.location-pill-te{margin-left:0}
+section{padding:58px 0}
+.section-heading h2{font-size:25px}
+.about-grid,.founder-grid{grid-template-columns:1fr;gap:30px}
+.about-logo{width:150px;height:150px}
+.founder-image{max-width:230px;margin:auto}
 }
 @media(max-width:480px){
-.header{padding:7px 8px}
-.logo-img{width:46px;height:46px;min-width:46px}
-.logo-text .hm1{font-size:19px}.logo-text .hsub{font-size:8.5px}
-.h-left{padding:25px 15px 28px}
-.org-name{font-size:36px}.org-full{font-size:23px}.telugu-meaning{font-size:15px}
-.location-pill{font-size:10.5px;padding:7px 10px}
-.location-pill-te{font-size:12px}
-.hero-stats{gap:6px}.hero-stats div{padding:9px 5px}
-.hero-stats b{font-size:16px}.hero-stats span{font-size:9px}
-.be,.be2{font-size:11px;padding:11px 15px}
-.sec h2{font-size:26px}
+.brand img{width:56px;height:56px;min-width:56px}
+.focus-grid{grid-template-columns:1fr}
+.hero h2{font-size:34px}
+.telugu-name{font-size:15px}
+.hero-buttons{flex-direction:column;align-items:flex-start}
+.info-box{padding:25px 18px}
 }
 </style>
 </head>
 <body>
 
-<header class="header">
-<div class="logo">
-<img src="IMG-20261114-WA4304.jpg" alt="MCRES Logo" class="logo-img">
-<div class="logo-text">
-<div class="hm1"><span class="h1">M</span><span class="h2">C</span><span class="h3">R</span><span class="h4">E</span><span class="h5">S</span></div>
-<span class="hsub"><span class="s1">MALLAIAH CENTER</span><br><span class="s2">FOR</span> <span class="s4">RIVER &amp; EARTH</span> <span class="s5">SCIENCES</span></span>
+<header>
+<div class="container navbar">
+<a href="/" class="brand">
+<img src="IMG-20261114-WA4304.jpg" alt="MCRES Logo">
+<div class="brand-text">
+<h1>MCRES</h1>
+<p>MALLAIAH CENTER FOR RIVER &amp; EARTH SCIENCES</p>
 </div>
-</div>
-<nav class="nav" aria-label="Main navigation">
-<a class="home" href="/">Home</a>
-<a class="about" href="/about/">About</a>
-<a class="research" href="/research/">Research</a>
-<a class="founder" href="/founder-director/">Founder &amp; Director</a>
-<a class="infodesk" href="/info-desk/">🔵 Info Desk</a>
-<a class="rkexampro" href="/rk-exam-pro/">RK EXAM PRO</a>
-<a class="contact" href="/contact/">Contact</a>
+</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<nav class="nav-links" id="navLinks">
+<a href="/">Home</a>
+<a href="/about/">About</a>
+<a href="/research/">Research</a>
+<a href="/founder-director/">Founder &amp; Director</a>
+<a href="/info-desk/">🔵 Info Desk</a>
+<a href="/contact/">Contact</a>
+<a href="/rk-exam-pro/" class="academy-link">RAMAKRISHNA ACADEMY</a>
 </nav>
-<button class="hamburger" aria-label="Open navigation menu" aria-controls="mob" aria-expanded="false" onclick="toggleMenu(true)">☰</button>
+</div>
 </header>
 
-<div id="mob" class="mob-menu">
-<button class="close" aria-label="Close navigation menu" onclick="toggleMenu(false)">✕</button>
-<a href="/">🌅 Home</a>
-<a href="/about/">💜 About</a>
-<a href="/research/">🌿 Research</a>
-<a href="/founder-director/">💖 Founder &amp; Director</a>
-<a href="/info-desk/">🔵 Info Desk</a>
-<a href="/rk-exam-pro/">🏆 RK EXAM PRO</a>
-<a href="/contact/">💧 Contact</a>
-</div>
-
 <section class="hero">
-<div class="h-left">
-<div class="badge">🌄 Exploring Rivers • Decoding Earth • Advancing Science</div>
-<div class="org-name">MCRES</div>
-<div class="org-full"><span class="o1">Mallaiah</span> <span class="o2">Center</span> <span class="o3">for</span><br><span class="o4">River &amp; Earth</span> <span class="o5">Sciences,</span> <span class="o6">India</span></div>
-<div class="telugu-meaning" lang="te"><span class="tm1">మల్లయ్య</span> <span class="tm2">నదులు</span> <span class="tm3">&amp;</span> <span class="tm4">భూ విజ్ఞాన శాస్త్రాల</span> <span class="tm5">అధ్యయన కేంద్రం, ఇండియా</span></div>
-<div class="founder"><span class="f1">Founder &amp; Director :</span><br><span class="f2">Dr</span> <span class="f3">Ramakrishna</span> <span class="f4">Manimadde</span><span class="f-te" lang="te"><span class="f1">వ్యవస్థాపకులు &amp; సంచాలకులు:</span><br><span class="f2">డాక్టర్</span> <span class="f3">రామకృష్ణ</span> <span class="f4">మనిమద్దె</span></span></div>
-<a class="founder-link" href="/founder-director/">Meet Founder &amp; Director →</a>
-<div class="sub">Interdisciplinary research for water, earth &amp; environmental resilience across India.</div>
-<div class="location-pill">📍 Based in <b>Hyderabad, Telangana</b> | Working across <b>India</b></div>
-<div class="location-pill-te" lang="te">📍 హైదరాబాద్ కేంద్రంగా - దేశవ్యాప్త పరిశోధన</div>
-<div class="desc">Advancing science through field studies, evidence-based analysis and collaboration with communities to understand and protect India's rivers, watersheds and earth systems for a sustainable future.</div>
-<div><a class="be" href="/research/">Explore Research →</a><a class="be2" href="/about/">About MCRES →</a></div>
-<div class="hero-stats">
-<div><b>4</b><span>Research Areas</span></div>
-<div><b>3</b><span>Key Initiatives</span></div>
-<div><b>India</b><span>Research Focus</span></div>
-</div>
-</div>
-<div class="h-right">
-<img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?q=80&w=2070&auto=format&fit=crop" alt="Mountain and natural landscape">
-<div class="float-card" style="top:20px;right:20px">🌊 Musi River Research</div>
-<div class="float-card" style="bottom:30px;left:20px">🛰️ GIS • Field • Science</div>
-</div>
-</section>
-
-<div class="strip">
-<div><div>📚</div><div><b>Research</b><span>Evidence-based inquiry</span></div></div>
-<div><div>📄</div><div><b>Publications</b><span>Knowledge sharing</span></div></div>
-<div><div>🌿</div><div><b>Field Initiatives</b><span>Learning from landscapes</span></div></div>
-</div>
-
-<section class="sec">
-<div class="eyebrow">What we study</div>
-<h2>Our Research Focus</h2>
-<div class="sh">Integrated interdisciplinary approaches to river and earth science research.</div>
-<div class="grid4">
-<div class="card"><div class="ico">🌊</div><h3>River Hydrology &amp; Management</h3><p>Studying river systems, flood resilience, sediment dynamics, watershed management and sustainable water-resource solutions across Indian river basins.</p><div class="telugu-small" lang="te">నదుల జలశాస్త్రం &amp; నిర్వహణ</div></div>
-<div class="card"><div class="ico">⛰️</div><h3>Earth Systems &amp; Geosciences</h3><p>Examining geological processes, landforms, soil systems and landscape evolution to understand environmental change.</p><div class="telugu-small" lang="te">భూ వ్యవస్థలు &amp; భూ విజ్ఞాన శాస్త్రం</div></div>
-<div class="card"><div class="ico">🌱</div><h3>Environmental Sciences</h3><p>Exploring human–environment interactions, ecosystem pressures and pathways towards ecological resilience.</p><div class="telugu-small" lang="te">పర్యావరణ శాస్త్రం</div></div>
-<div class="card"><div class="ico">🛰️</div><h3>GIS &amp; Spatial Analysis</h3><p>Applying GIS, remote sensing and spatial methods to interpret changing landscapes and support research.</p><div class="telugu-small" lang="te">GIS &amp; ప్రాదేశిక విశ్లేషణ</div></div>
-</div>
-</section>
-
-<section class="sec" style="padding-top:10px">
-<div class="about-wrap">
+<div class="container">
+<div class="hero-content">
+<span class="hero-label">Independent Research Initiative</span>
+<h2>Exploring Rivers.<br>Decoding <span>Earth.</span><br>Advancing Science.</h2>
+<p class="tagline">MALLAIAH CENTER FOR RIVER &amp; EARTH SCIENCES, INDIA</p>
+<p class="telugu-name" lang="te">మల్లయ్య నదులు &amp; భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం, ఇండియా</p>
+<p class="hero-description">An independent, non-governmental research initiative dedicated to understanding river systems, earth processes, environmental dynamics and spatial relationships through scientific inquiry.</p>
 <div>
-<div class="eyebrow" style="text-align:left">About MCRES</div>
-<h2>Understanding Earth.<br>Protecting Rivers.<br>Sharing Knowledge.</h2>
-<p>Mallaiah Center for River &amp; Earth Sciences (MCRES) is an independent, non-governmental initiative focused on research, scientific understanding and knowledge dissemination in river and earth sciences.</p>
-<p lang="te">మల్లయ్య నదులు &amp; భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం (MCRES) అనేది ఒక స్వతంత్ర, ప్రభుత్వేతర సంస్థ.</p>
-<p>Based in Hyderabad, Telangana, MCRES works across India, bringing together geology, geography, hydrology and environmental science.</p>
-<p><a class="be" href="/about/">Know More About MCRES →</a></p>
+<span class="location-pill">📍 Based in <b>Hyderabad, Telangana</b> | Working across <b>India</b></span>
+<span class="location-pill-te" lang="te">📍 హైదరాబాద్ కేంద్రంగా, దేశవ్యాప్త పరిశోధన</span>
 </div>
-<div class="about-box">
-<img src="IMG-20261114-WA4304.jpg" alt="MCRES Logo" class="about-logo">
-<b>Knowledge for a Sustainable Tomorrow</b>
-<p>Our work connects scientific investigation with public understanding.</p>
-<p style="margin-top:12px;font-weight:800;color:#7c2d12">📍 Based in Hyderabad, Telangana<br>🌏 Working across India</p>
+<div class="hero-buttons">
+<a href="/research/" class="btn btn-primary">Explore Research</a>
+<a href="/about/" class="btn btn-outline">About MCRES</a>
+</div>
 </div>
 </div>
 </section>
 
-<section class="sec" style="padding-top:10px">
-<div class="eyebrow">Research &amp; Knowledge Initiatives</div>
-<h2>Selected Initiatives</h2>
-<div class="sh">Connecting scientific inquiry, field-based studies and knowledge development.</div>
-<div class="two-grid">
-<div class="proj">
-<div class="tag">Research Framework · MCRES-FRP-01</div>
-<h3>Integrated Assessment of the Musi River System</h3>
-<p>Research on river–urban interactions, flood vulnerability and environmental change in Hyderabad.</p>
+<section class="focus-section">
+<div class="container">
+<div class="section-heading">
+<span class="eyebrow">Research Domains</span>
+<h2>Research Focus</h2>
+<p>Integrating earth sciences, environmental understanding and geospatial perspectives to study natural systems.</p>
+</div>
+<div class="focus-grid">
+<div class="focus-card"><div class="focus-icon">🌊</div><h3>River Hydrology &amp; Management</h3><p>Understanding river systems, drainage networks, hydrological processes and water resource dynamics.</p><div class="telugu-small" lang="te">నదుల జలశాస్త్రం &amp; నిర్వహణ</div></div>
+<div class="focus-card"><div class="focus-icon">🌍</div><h3>Earth Systems &amp; Geosciences</h3><p>Exploring geological processes, landforms, geomorphology and the physical environment.</p><div class="telugu-small" lang="te">భూ వ్యవస్థలు &amp; భూ విజ్ఞాన శాస్త్రం</div></div>
+<div class="focus-card"><div class="focus-icon">🌱</div><h3>Environmental Sciences</h3><p>Examining environmental systems, ecological interactions and human-environment relationships.</p><div class="telugu-small" lang="te">పర్యావరణ శాస్త్రం</div></div>
+<div class="focus-card"><div class="focus-icon">🗺️</div><h3>GIS &amp; Spatial Analysis</h3><p>Applying geospatial technologies, mapping and spatial analysis to earth and environmental research.</p><div class="telugu-small" lang="te">GIS &amp; ప్రాదేశిక విశ్లేషణ</div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="about-grid">
+<div class="about-content">
+<span class="eyebrow">Who We Are</span>
+<h2>About MCRES</h2>
+<p>Mallaiah Center for River &amp; Earth Sciences (MCRES) is an independent, non-governmental research initiative established to encourage scientific understanding of rivers, earth systems and environmental processes.</p>
+<p lang="te">మల్లయ్య నదులు &amp; భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం (MCRES) అనేది ఒక స్వతంత్ర, ప్రభుత్వేతర సంస్థ.</p>
+<p>MCRES brings together perspectives from Geology, Geography and Environmental Sciences to explore the relationships between land, water, ecosystems and human activities. Based in Hyderabad, Telangana, it works across India.</p>
+<a href="/about/" class="btn btn-primary">Read More</a>
+</div>
+<div class="about-highlight">
+<img src="IMG-20261114-WA4304.jpg" alt="MCRES Logo" class="about-logo">
+<h3>Our Vision</h3>
+<p>To promote scientific inquiry and research-based understanding of river systems, earth processes and environmental change.</p>
+<br>
+<h3>Our Approach</h3>
+<p>Field observation, scientific analysis, geographical interpretation and the integration of earth and environmental sciences.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="initiatives-section">
+<div class="container">
+<div class="section-heading">
+<span class="eyebrow">Research in Progress</span>
+<h2>Selected Research Initiatives</h2>
+<p>Connecting scientific inquiry, field-based studies and knowledge development.</p>
+</div>
+<div class="initiative-grid">
+<article class="initiative-card">
+<div class="initiative-top"><span>Research Framework</span><h3>Integrated Assessment of the Musi River System</h3></div>
+<div class="initiative-body">
+<span class="project-code">MCRES-FRP-01</span>
+<p>Research on river-urban interactions, flood vulnerability and environmental change in Hyderabad.</p>
 <div class="telugu-small" lang="te">మూసీ నదీ వ్యవస్థ సమగ్ర అధ్యయనం</div>
 </div>
-<div class="proj">
-<div class="tag">Research &amp; Publication Initiative</div>
-<h3>Deccan Water Systems</h3>
+</article>
+<article class="initiative-card">
+<div class="initiative-top"><span>Publication Initiative</span><h3>Deccan Water Systems</h3></div>
+<div class="initiative-body">
+<span class="project-code">MCRES-PUB-01</span>
 <p>A planned two-book scholarly work exploring the conceptual, scientific and reference dimensions of water systems in the Deccan region.</p>
 <div class="telugu-small" lang="te">దక్కన్ జల వ్యవస్థలు</div>
 </div>
-<div class="proj">
-<div class="tag">Village Tank Research · MCRES-VTR-01</div>
-<h3>Mella Duppalapally Tank Study</h3>
-<p>A field-oriented study of the village tank system, its geographical setting and surrounding environmental context.</p>
+</article>
+<article class="initiative-card">
+<div class="initiative-top"><span>Field Research Initiative</span><h3>Mella Duppalapally Tank Study</h3></div>
+<div class="initiative-body">
+<span class="project-code">MCRES-VTR-01</span>
+<p>A field-oriented study of the geographical, hydrological and environmental dimensions of the village tank system at Mella Duppalapally, Telangana, including its catchment, drainage and seasonal water variations.</p>
 <div class="telugu-small" lang="te">మేళ్ళ దుప్పలపల్లి చెరువు అధ్యయనం</div>
 </div>
+</article>
+</div>
 </div>
 </section>
 
-<section class="sec" style="padding-top:10px">
-<div class="exam-section">
-<div class="exam-label">Educational Initiative</div>
-<h2>RK EXAM PRO</h2>
-<p style="font-size:17px;font-weight:800;color:#fff">Online Test Series for Telangana Competitive Exams</p>
-<p style="margin-top:12px">RK EXAM PRO is an educational initiative associated with the Founder &amp; Director of MCRES. It focuses on online test series and examination practice for Telangana competitive examinations.</p>
-<p style="margin-top:10px"><span style="color:#ffd700;font-weight:800">Aspire. Achieve.</span></p>
-<a class="exam-btn" href="/rk-exam-pro/">Explore RK EXAM PRO →</a>
-<div class="exam-note">RK EXAM PRO is a separate educational initiative. It is not an MCRES research programme or research division.</div>
+<section>
+<div class="container">
+<div class="section-heading">
+<span class="eyebrow">Leadership</span>
+<h2>Founder &amp; Director</h2>
+</div>
+<div class="founder-grid">
+<img src="founder.jpg" alt="Dr. Ramakrishna Manimadde" class="founder-image">
+<div class="founder-content">
+<h2>Dr. Ramakrishna Manimadde</h2>
+<div class="founder-te" lang="te">డాక్టర్ రామకృష్ణ మనిమద్దె, వ్యవస్థాపకులు &amp; సంచాలకులు</div>
+<p class="founder-role">Earth Scientist &amp; River Systems Researcher</p>
+<p>Dr. Ramakrishna Manimadde is an earth scientist with academic backgrounds in Geology and Geography and research interests in river systems, environmental processes and geospatial studies.</p>
+<p>As Founder &amp; Director of MCRES, he aims to encourage independent research, scientific documentation and interdisciplinary approaches to river and earth sciences.</p>
+<a href="/founder-director/" class="btn btn-primary">View Profile</a>
+</div>
+</div>
 </div>
 </section>
 
-<section class="sec" style="padding-top:10px">
-<div class="light-card">
-<div class="eyebrow">Stay informed</div>
+<section class="academy-section">
+<div class="container">
+<div class="academy-content">
+<span class="eyebrow">Separate Educational Initiative</span>
+<h2>RAMAKRISHNA ACADEMY</h2>
+<h3>RK EXAM PRO</h3>
+<p class="academy-tagline">Aspire. Achieve.</p>
+<p>RK EXAM PRO is an educational initiative of RAMAKRISHNA ACADEMY, founded and managed by Dr. Ramakrishna Manimadde. It focuses on online test series and examination practice for Telangana state-level competitive examinations, including TGPSC and other recruitment examinations.</p>
+<p>RAMAKRISHNA ACADEMY is an independent educational initiative and is separate from the research activities of MCRES.</p>
+<a href="/rk-exam-pro/" class="btn">Visit RAMAKRISHNA ACADEMY</a>
+</div>
+</div>
+</section>
+
+<section class="info-section">
+<div class="container">
+<div class="section-heading">
+<span class="eyebrow">Knowledge &amp; Resources</span>
 <h2>🔵 MCRES Info Desk</h2>
-<p style="font-size:13px;color:#475569;line-height:1.7">Updates and knowledge resources from rivers, earth sciences and environmental studies.</p>
-<div class="info-item"><div class="ic">📢</div><div><b>Research Updates</b><p>Follow research activities and field observations.</p></div></div>
-<div class="info-item"><div class="ic">🔬</div><div><b>Science Awareness</b><p>Scientific perspectives on rivers, water and environment.</p></div></div>
-<div class="info-item"><div class="ic">📚</div><div><b>Learning Resources</b><p>Educational information related to earth and environmental sciences.</p></div></div>
-<p style="margin-top:20px"><a class="be" href="/info-desk/">Explore Info Desk →</a></p>
+<p>A knowledge-oriented space for information, scientific resources and research-related updates.</p>
+</div>
+<div class="info-box">
+<h3>Explore the Info Desk</h3>
+<p>Access information and resources related to earth sciences, river systems, environmental studies and geographical research.</p>
+<a href="/info-desk/" class="btn btn-primary">Visit Info Desk</a>
+</div>
 </div>
 </section>
 
-<section class="sec" style="padding-top:10px">
-<div class="contact-sec">
-<div class="eyebrow" style="color:#fde68a">Connect with us</div>
+<section>
+<div class="container">
+<div class="contact-content">
+<span class="eyebrow">Connect With Us</span>
 <h2>Contact MCRES</h2>
-<p>For research communication and information about MCRES activities, visit our official website.</p>
-<p style="font-weight:800;color:#fde68a">📍 Based in Hyderabad, Telangana | Working across India</p>
-<a class="btn-white" href="/contact/">Contact MCRES →</a>
+<p>For research-related communication, academic collaboration and general enquiries, please visit our contact page.</p>
+<p><strong>Mallaiah Center for River &amp; Earth Sciences</strong></p>
+<p>📍 Hyderabad, Telangana, India | Working across India</p>
+<a href="/contact/" class="btn btn-primary">Contact Us</a>
+</div>
 </div>
 </section>
 
 <footer>
-<div class="foot">
-<div>
-<img src="IMG-20261114-WA4304.jpg" alt="MCRES Logo" class="foot-logo">
-<h3>MCRES</h3>
-<p><b style="display:inline;color:#fff">Mallaiah Center for River &amp; Earth Sciences</b><br>Exploring Rivers • Decoding Earth • Advancing Science</p>
-<p lang="te">మల్లయ్య నదులు &amp; భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం, ఇండియా</p>
-<p>📍 Based in Hyderabad, Telangana | 🌏 Working across India</p>
-</div>
-<div>
-<b>Explore</b>
-<a href="/about/">About MCRES</a>
-<a href="/research/">Research Focus</a>
+<div class="container">
+<img src="IMG-20261114-WA4304.jpg" alt="MCRES Logo" class="footer-logo">
+<div class="footer-brand">MCRES</div>
+<p>Mallaiah Center for River &amp; Earth Sciences, India</p>
+<p class="footer-te" lang="te">మల్లయ్య నదులు &amp; భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం, ఇండియా</p>
+<p>Exploring Rivers • Decoding Earth • Advancing Science</p>
+<p>📍 Based in Hyderabad, Telangana | Working across India</p>
+<div class="footer-links">
+<a href="/">Home</a>
+<a href="/about/">About</a>
+<a href="/research/">Research</a>
 <a href="/founder-director/">Founder &amp; Director</a>
+<a href="/info-desk/">Info Desk</a>
+<a href="/rk-exam-pro/">RAMAKRISHNA ACADEMY</a>
 <a href="/contact/">Contact</a>
 </div>
-<div>
-<b>Resources &amp; Initiatives</b>
-<a href="/info-desk/">🔵 Info Desk</a>
-<a href="/rk-exam-pro/">🏆 RK EXAM PRO</a>
-<a href="/research/">Research Initiatives</a>
+<p class="copyright">© <span id="year"></span> MCRES. All Rights Reserved.</p>
 </div>
-</div>
-<div class="copy">© Mallaiah Center for River &amp; Earth Sciences (MCRES). All rights reserved.<br>Based in Hyderabad, Telangana | Working across India</div>
 </footer>
 
 <script>
-function toggleMenu(show){
-  var menu=document.getElementById("mob");
-  var button=document.querySelector(".hamburger");
-  menu.style.display=show?"block":"none";
-  button.setAttribute("aria-expanded",show?"true":"false");
-}
-document.querySelectorAll(".mob-menu a").forEach(function(link){
-  link.addEventListener("click",function(){toggleMenu(false);});
+const menuToggle=document.getElementById("menuToggle");
+const navLinks=document.getElementById("navLinks");
+menuToggle.addEventListener("click",function(){
+  navLinks.classList.toggle("active");
+  const isExpanded=navLinks.classList.contains("active");
+  menuToggle.setAttribute("aria-expanded",isExpanded);
+  menuToggle.innerHTML=isExpanded?"&times;":"☰";
 });
+document.querySelectorAll(".nav-links a").forEach(function(link){
+  link.addEventListener("click",function(){
+    navLinks.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded","false");
+    menuToggle.innerHTML="☰";
+  });
+});
+document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
