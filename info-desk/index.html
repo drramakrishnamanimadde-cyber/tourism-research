@@ -1,13 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MCRES INFO DESK - Founder Dr Ramakrishna Manimadde</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Fraunces:opsz,wght@9..144,700&display=swap" rel="stylesheet">
+<title>MCRES INFO DESK – Founder Dr Ramakrishna Manimadde</title>
+<meta name="description" content="MCRES Info Desk, a non-governmental informational guide for student and graduate awareness, by Dr Ramakrishna Manimadde.">
+<meta name="author" content="Dr Ramakrishna Manimadde">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Fraunces:opsz,wght@9..144,700&family=Noto+Sans+Telugu:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"Plus Jakarta Sans",sans-serif;background:linear-gradient(180deg,#fffaf5,#fdf6ee,#f8f9ff);min-height:100vh}
+body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif;background:linear-gradient(180deg,#fffaf5,#fdf6ee,#f8f9ff);min-height:100vh}
 .top-dark{background:linear-gradient(180deg,#254f80,#1e3a5f 60%,#0a1e42);color:#fff;text-align:center;padding:20px 12px 18px;box-shadow:inset 0 -10px 25px rgba(0,0,0,0.35),0 10px 22px rgba(0,0,0,0.20)}
 .logo-wrap{width:92px;height:92px;margin:0 auto 12px;border-radius:50%;box-shadow:0 12px 22px rgba(0,0,0,0.45);overflow:hidden}
 .logo-wrap img{width:100%;height:100%;border-radius:50%;object-fit:cover;clip-path:circle(46% at 50% 50%);transform:scale(1.07)}
@@ -28,13 +30,13 @@ body{font-family:"Plus Jakarta Sans",sans-serif;background:linear-gradient(180de
 .intro{text-align:center;color:#57534e;font-size:12.5px;line-height:1.6;margin-bottom:20px}
 .card{background:linear-gradient(180deg,#ffffff,#fefaf1);border-radius:18px;padding:22px;border-left:5px solid #60a5fa;box-shadow:0 1px 0 #fff inset,0 18px 30px rgba(0,0,0,0.13),0 6px 12px rgba(0,0,0,0.08);margin-bottom:20px;transform:perspective(1000px) rotateX(1.5deg);transition:0.3s}
 .card:hover{transform:perspective(1000px) rotateX(0deg) translateY(-6px);box-shadow:0 28px 40px rgba(0,0,0,0.16)}
-.card.ugc{border-left-color:#fb7185}.card.csir{border-left-color:#34d399}.card.tgpsc{border-left-color:#f59e0b}
+.card.rk{border-left-color:#7a0f2b}.card.ugc{border-left-color:#fb7185}.card.csir{border-left-color:#34d399}.card.tgpsc{border-left-color:#f59e0b}
 .card h3{font-size:16px;color:#1e293b;margin-bottom:8px}
 .card p{font-size:12.5px;color:#57534e;line-height:1.6;margin-bottom:14px}
 .btns{display:flex;gap:10px;flex-wrap:wrap}
 .btn{flex:1;min-width:120px;max-width:220px;padding:12px 14px;border-radius:12px;font-size:13px;font-weight:800;text-align:center;text-decoration:none;transition:0.2s}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 #000 !important}
-.btn.telugu{background:linear-gradient(180deg,#ffab7a,#f59e6b 55%,#e07a3a);color:#fff;box-shadow:0 5px 0 #9a4a15,0 12px 20px rgba(245,158,107,0.35),inset 0 1px 0 #fff}
+.btn.rk1{background:linear-gradient(180deg,#7a0f2b,#5c0a20);color:#ffd700;border:1px solid #d5a94f;box-shadow:0 5px 0 #3d0514,0 12px 20px rgba(122,15,43,0.35),inset 0 1px 0 #fff}
 .btn.english{background:linear-gradient(180deg,#ffffff,#eef2f8);color:#2563eb;border:2px solid #2563eb;box-shadow:0 5px 0 #1e3a8a,0 12px 20px rgba(37,99,235,0.22),inset 0 1px 0 #fff}
 .btn.ugc1{background:linear-gradient(180deg,#ff8fa3,#fb7185 55%,#e11d48);color:#fff;box-shadow:0 5px 0 #9f1239,0 12px 20px rgba(251,113,133,0.35),inset 0 1px 0 #fff}
 .btn.csir1{background:linear-gradient(180deg,#3ed9a4,#10b981 55%,#047857);color:#fff;box-shadow:0 5px 0 #065f46,0 12px 20px rgba(16,185,129,0.35),inset 0 1px 0 #fff}
@@ -44,23 +46,24 @@ body{font-family:"Plus Jakarta Sans",sans-serif;background:linear-gradient(180de
 .top-nav{text-align:center;margin:10px 0 0;font-size:13px}
 .top-nav a{color:#1e3a5f;font-weight:700;text-decoration:none;margin:0 6px;padding:6px 8px;border-radius:8px}
 .top-nav a:hover{background:#eef2f8;box-shadow:0 3px 0 #cbd6e6}
+@media (prefers-reduced-motion: reduce){.card,.btn{transition:none}}
 </style>
 </head>
 <body>
 <div class="top-dark">
 <div class="logo-wrap"><img src="../IMG-20261114-WA4304.jpg" alt="MCRES Logo"></div>
-<div class="main-title"><span class="c1">MALLAIAH</span> <span class="c2">CENTER</span> <span class="c3">FOR</span><br><span class="c4">RIVER & EARTH</span> <span class="c5">SCIENCES</span></div>
-<div class="founder"><span class="f1">Founder & Director :</span> <span class="f2">Dr</span> <span class="f3">Ramakrishna</span> <span class="f4">Manimadde</span></div>
+<div class="main-title"><span class="c1">MALLAIAH</span> <span class="c2">CENTER</span> <span class="c3">FOR</span><br><span class="c4">RIVER &amp; EARTH</span> <span class="c5">SCIENCES</span></div>
+<div class="founder"><span class="f1">Founder &amp; Director:</span> <span class="f2">Dr</span> <span class="f3">Ramakrishna</span> <span class="f4">Manimadde</span></div>
 </div>
-<div class="top-nav"><a href="/">🏠 Home</a> | <a href="/about/">About</a> | <a href="/research/">Research</a> | <a href="/founder-director/">💖 Founder & Director</a> | <a href="/info-desk/">🔵 Info Desk</a> | <a href="/mcresacademy-app/">📱 MALLAIAH ACADEMY App</a></div>
+<div class="top-nav"><a href="/">🏠 Home</a> | <a href="/about/">About</a> | <a href="/research/">Research</a> | <a href="/founder-director/">Founder &amp; Director</a> | <a href="/info-desk/">🔵 Info Desk</a> | <a href="/rk-exam-pro/">RK EXAM PRO</a></div>
 <div class="wrapper">
 <h1 class="title">MCRES INFO DESK</h1>
-<div class="banner">Info Desk - Informational Guide - Non-Governmental<br>For Student & Graduate Awareness</div>
+<div class="banner">Info Desk – Informational Guide – Non-Governmental<br>For Student &amp; Graduate Awareness</div>
 <p class="intro">MCRES Info Desk is a non-governmental informational initiative by Mallaiah Center. Helping students stay informed for 2026.</p>
-<div class="card"><h3>🗳️ Graduate MLC Voter Registration - Form 18 Guide 2026</h3><p>Mahabubnagar-RangaReddy-Hyderabad & Warangal-Khammam-Nalgonda. Last Date: 06-11-2026.</p><div class="btns"><a class="btn telugu" href="https://drramakrishnamanimadde-cyber.github.io/tourism-research/info-desk/graduate-mlc-form-18-guide/">తెలుగు / Telugu</a><a class="btn english" href="https://drramakrishnamanimadde-cyber.github.io/tourism-research/info-desk/graduate-mlc-form-18-guide-english/">English Version</a></div></div>
+<div class="card rk"><h3>📚 RK EXAM PRO – Prepare • Practice • Succeed</h3><p>Practice and examination preparation for students, powered by Ramakrishna Academy. Aspire – Achieve. By Dr Ramakrishna Manimadde.</p><div class="btns"><a class="btn rk1" href="/rk-exam-pro/">Open RK EXAM PRO</a></div></div>
 <div class="card ugc"><h3>🎓 UGC NET December 2026 Notification OUT!</h3><p>Apply Online Started! Fees, Syllabus, Eligibility. Complete Guide by MCRES Hyderabad.</p><div class="btns"><a class="btn ugc1" href="https://mcres.in/ugc-net-dec-2026-apply-online.html">UGC NET Apply Guide</a><a class="btn english" href="https://mcres.in/ugc-net">UGC NET Full Info</a></div></div>
-<div class="card csir"><h3>🧪 CSIR NET December 2026 Notification OUT!</h3><p>Apply Online Started! Application, Fee, Syllabus. Complete Info by MCRES Hyderabad.</p><div class="btns"><a class="btn csir1" href="https://mcres.in/csir-net">CSIR NET Guide</a><a class="btn english" href="https://mcres.in/csir-net">Syllabus & Details</a></div></div>
-<div class="card tgpsc"><h3>🎯 TGPSC New Registration & Notifications 2026 <span style="background:#fef3c7;color:#92400e;font-size:10px;padding:2px 6px;border-radius:99px">NEW</span></h3><p>One Time Registration (OTR) - TG Public Service Commission. Latest Group-1,2,3,4 Notifications, Syllabus, Exam Dates. MCRES Guide + Official Link.</p><div class="btns"><a class="btn tgpsc1" href="https://mcres.in/tgpsc">TGPSC Guide - mcres.in</a><a class="btn english" href="https://www.tgpsc.gov.in">Official - tgpsc.gov.in</a></div></div>
+<div class="card csir"><h3>🧪 CSIR NET December 2026 Notification OUT!</h3><p>Apply Online Started! Application, Fee, Syllabus. Complete Info by MCRES Hyderabad.</p><div class="btns"><a class="btn csir1" href="https://mcres.in/csir-net">CSIR NET Guide</a><a class="btn english" href="https://mcres.in/csir-net">Syllabus &amp; Details</a></div></div>
+<div class="card tgpsc"><h3>🎯 TGPSC New Registration &amp; Notifications 2026 <span style="background:#fef3c7;color:#92400e;font-size:10px;padding:2px 6px;border-radius:99px">NEW</span></h3><p>One Time Registration (OTR) – TG Public Service Commission. Latest Group-1, 2, 3, 4 Notifications, Syllabus, Exam Dates. MCRES Guide + Official Link.</p><div class="btns"><a class="btn tgpsc1" href="https://mcres.in/tgpsc">TGPSC Guide – mcres.in</a><a class="btn english" href="https://www.tgpsc.gov.in">Official – tgpsc.gov.in</a></div></div>
 <div class="disclaimer">Disclaimer: Informational guide only. MCRES is non-governmental. Verify with official sources.</div>
 <a class="back" href="/">← Back to Home</a>
 </div>
