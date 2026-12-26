@@ -157,7 +157,7 @@ footer{background:#0b202a;color:#fff;padding:45px 0 20px;border-top:5px solid va
 <span>MALLAIAH CENTER FOR RIVER &amp; EARTH SCIENCES</span>
 </div>
 </a>
-<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
 <nav class="nav-links" id="navLinks">
 <a href="/">Home</a>
 <a href="/about/" class="active">About</a>
@@ -197,14 +197,14 @@ footer{background:#0b202a;color:#fff;padding:45px 0 20px;border-top:5px solid va
 <div class="intro">
 <h3>About MCRES</h3>
 <p>Mallaiah Center for River &amp; Earth Sciences (MCRES) is an independent, non-governmental research initiative based in Hyderabad, Telangana, with a research perspective extending across India.</p>
-<p>It is inspired by the vision to understand our rivers as living systems and our Earth as a dynamic archive. We study how rivers shape landscapes, how landscapes influence water, and how human actions transform both. Through field research, geospatial science, and community engagement, MCRES creates knowledge that helps protect water resources and build climate-resilient futures.</p>
-<p class="telugu">మల్లయ్య నదులు మరియు భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం (MCRES) అనేది ఒక స్వతంత్ర, ప్రభుత్వేతర పరిశోధనా కార్యక్రమం. హైదరాబాద్ కేంద్రంగా, దేశవ్యాప్తంగా పరిశోధన చేస్తుంది.</p>
+<p>It is inspired by the vision to understand our rivers as living systems and our Earth as a dynamic archive. We study how rivers shape landscapes, how landscapes influence water, and how human actions transform both. Through field-based research, geospatial science, scientific documentation, and collaborative approaches, MCRES seeks to generate knowledge that contributes to the understanding and sustainable management of water resources and the environment.</p>
+<p class="telugu">మల్లయ్య నదులు మరియు భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం (MCRES) అనేది ఒక స్వతంత్ర, ప్రభుత్వేతర పరిశోధనా కార్యక్రమం. హైదరాబాద్ కేంద్రంగా పనిచేస్తూ, దేశవ్యాప్తంగా నదీ వ్యవస్థలు, భూ ప్రక్రియలు, పర్యావరణ మార్పులపై పరిశోధనను ప్రోత్సహిస్తుంది.</p>
 </div>
 
 <div class="sec">
 <div class="sec-head"><div class="n">1</div><h3>Institutional Vision</h3></div>
 <div class="vision">
-<p><strong>MCRES aims to develop into a multidisciplinary research and scientific knowledge institution dedicated to understanding river systems, Earth processes, environmental change, and their interactions with human society.</strong></p>
+<p><strong>MCRES aims to grow into a multidisciplinary research initiative that advances scientific understanding of river systems, Earth processes, environmental change, and their interactions with human society.</strong></p>
 <p>MCRES will combine field-based research, scientific analysis, geospatial approaches, evidence synthesis, scientific documentation, education, and public science communication to generate knowledge that contributes to sustainable management of rivers, landscapes, water resources, and the environment.</p>
 </div>
 </div>
@@ -283,12 +283,14 @@ const navLinks=document.getElementById("navLinks");
 menuToggle.addEventListener("click",function(){
   const isOpen=navLinks.classList.toggle("active");
   menuToggle.setAttribute("aria-expanded",isOpen);
+  menuToggle.setAttribute("aria-label",isOpen?"Close navigation":"Open navigation");
   menuToggle.innerHTML=isOpen?"&times;":"&#9776;";
 });
 document.querySelectorAll("#navLinks a").forEach(function(link){
   link.addEventListener("click",function(){
     navLinks.classList.remove("active");
     menuToggle.setAttribute("aria-expanded","false");
+    menuToggle.setAttribute("aria-label","Open navigation");
     menuToggle.innerHTML="&#9776;";
   });
 });
