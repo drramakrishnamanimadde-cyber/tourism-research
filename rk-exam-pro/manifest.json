@@ -1,7 +1,7 @@
 {
   "name": "RK EXAM PRO",
   "short_name": "RK EXAM PRO",
-  "description": "RK EXAM PRO - Prepare. Practice. Succeed. Powered by Ramakrishna Academy",
+  "description": "Prepare Practice Succeed. Powered by RAMAKRISHNA ACADEMY.",
   "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
@@ -12,22 +12,16 @@
   "lang": "en",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "rk-exam-pro-logo.jpg",
       "sizes": "192x192",
-      "type": "image/png",
+      "type": "image/jpeg",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "rk-exam-pro-logo.jpg",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/jpeg",
       "purpose": "any"
-    },
-    {
-      "src": "icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }
