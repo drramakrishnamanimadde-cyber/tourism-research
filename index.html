@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MCRES | Mallaiah Center for River & Earth Sciences, India</title>
 <meta name="description" content="Mallaiah Center for River & Earth Sciences (MCRES) is an independent, non-governmental research initiative based in Hyderabad, Telangana, working across India on rivers, earth systems, environmental sciences and geospatial research.">
-<meta name="author" content="Dr. Ramakrishna Manimadde">
+<meta name="author" content="Dr Ramakrishna Manimadde">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://mcres.in/">
 <link rel="icon" type="image/jpeg" href="/IMG-20261114-WA4304.jpg">
@@ -17,7 +17,7 @@
 <meta property="og:image" content="https://mcres.in/IMG-20261114-WA4304.jpg">
 <meta name="theme-color" content="#102c3a">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Mallaiah Center for River & Earth Sciences","alternateName":"MCRES","url":"https://mcres.in/","logo":"https://mcres.in/IMG-20261114-WA4304.jpg","description":"An independent, non-governmental research initiative focused on river systems, earth sciences, environmental sciences and geospatial research.","founder":{"@type":"Person","name":"Dr. Ramakrishna Manimadde","jobTitle":"Founder & Director","url":"https://mcres.in/founder-director/"},"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"}}
+{"@context":"https://schema.org","@type":"Organization","name":"Mallaiah Center for River & Earth Sciences","alternateName":"MCRES","url":"https://mcres.in/","logo":"https://mcres.in/IMG-20261114-WA4304.jpg","foundingDate":"2025","description":"An independent, non-governmental research initiative focused on river systems, earth sciences, environmental sciences and geospatial research.","founder":{"@type":"Person","name":"Dr Ramakrishna Manimadde","jobTitle":"Founder & Director","url":"https://mcres.in/founder-director/"},"address":{"@type":"PostalAddress","addressLocality":"Hyderabad","addressRegion":"Telangana","addressCountry":"IN"}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,6 +26,7 @@
 :root{--navy:#102c3a;--teal:#168b86;--teal-dark:#08736f;--gold:#d5a94f;--cream:#f7f8f5;--white:#fff;--text:#263b43;--muted:#687a80;--border:#e3e9e7;--shadow:0 12px 35px rgba(16,44,58,.08)}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:95px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif;color:var(--text);background:var(--white);line-height:1.7}
 .telugu{font-family:"Noto Sans Telugu",sans-serif}
 a{text-decoration:none;color:inherit}
@@ -46,7 +47,7 @@ header{background:var(--white);position:sticky;top:0;z-index:1000;box-shadow:0 2
 .brand-text span{display:block;color:var(--teal);font-size:10px;font-weight:800;letter-spacing:1.1px;margin-top:3px;white-space:nowrap}
 .nav-links{display:flex;align-items:center;gap:22px}
 .nav-links a{color:var(--navy);font-size:12.5px;font-weight:700;white-space:nowrap}
-.nav-links a:hover{color:var(--teal)}
+.nav-links a:hover,.nav-links a.active{color:var(--teal)}
 .nav-links .academy-link{background:linear-gradient(180deg,#7a0f2b,#5c0a20);color:#ffd700;padding:9px 14px;border-radius:99px;border:1px solid var(--gold)}
 .menu-toggle{display:none;border:none;background:none;color:var(--navy);font-size:30px;cursor:pointer;min-width:44px;flex:none}
 .hero{min-height:600px;display:flex;align-items:center;color:var(--white);border-bottom:5px solid var(--gold);background:linear-gradient(90deg,rgba(8,31,43,.84),rgba(8,31,43,.36)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Pakhal%20lake.jpg?width=1920") center/cover no-repeat}
@@ -185,9 +186,9 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <span>MALLAIAH CENTER FOR RIVER &amp; EARTH SCIENCES</span>
 </div>
 </a>
-<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰</button>
 <nav class="nav-links" id="navLinks">
-<a href="/">Home</a>
+<a href="/" class="active">Home</a>
 <a href="/about/">About</a>
 <a href="/research/">Research</a>
 <a href="/founder-director/">Founder &amp; Director</a>
@@ -204,9 +205,9 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <div class="hero-label">Independent Research Initiative</div>
 <h2>Mallaiah Center for<br><span>River &amp; Earth Sciences</span></h2>
 <p class="tagline">Exploring Rivers • Decoding Earth • Advancing Science</p>
-<p class="telugu-name telugu">మల్లయ్య నదులు &amp; భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం, ఇండియా</p>
+<p class="telugu-name telugu" lang="te">మల్లయ్య నదులు మరియు భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం</p>
 <p class="hero-description">An independent, non-governmental research initiative dedicated to understanding river systems, earth processes, environmental dynamics and spatial patterns through scientific inquiry and research.</p>
-<div class="location-pill">📍 Based in <b>Hyderabad, Telangana</b> | Working across <b>India</b> &nbsp;|&nbsp; <span class="telugu">హైదరాబాద్ కేంద్రంగా, దేశవ్యాప్త పరిశోధన</span></div>
+<div class="location-pill">📍 Based in <b>Hyderabad, Telangana</b> | Working across <b>India</b> &nbsp;|&nbsp; <span class="telugu" lang="te">హైదరాబాద్ కేంద్రంగా, దేశవ్యాప్త పరిశోధన</span></div>
 <div class="hero-buttons">
 <a href="/research/" class="btn">Explore Research</a>
 <a href="/about/" class="btn btn-outline">About MCRES</a>
@@ -223,10 +224,10 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <p>Interdisciplinary scientific perspectives to understand the interconnected processes shaping rivers, landscapes and the environment.</p>
 </div>
 <div class="focus-grid">
-<div class="focus-card"><div class="focus-icon">〰</div><h3>River Hydrology &amp; Management</h3><p>Study of river systems, drainage networks, hydrological processes, water resources and river basin dynamics.</p><div class="telugu-small">నదుల జలశాస్త్రం &amp; నిర్వహణ</div></div>
-<div class="focus-card"><div class="focus-icon">◈</div><h3>Earth Systems &amp; Geosciences</h3><p>Understanding geological structures, landforms, geomorphological processes and earth surface evolution.</p><div class="telugu-small">భూ వ్యవస్థలు &amp; భూ విజ్ఞాన శాస్త్రం</div></div>
-<div class="focus-card"><div class="focus-icon">♧</div><h3>Environmental Sciences</h3><p>Research on environmental systems, natural resources, ecological processes and human-environment interactions.</p><div class="telugu-small">పర్యావరణ శాస్త్రం</div></div>
-<div class="focus-card"><div class="focus-icon">⌖</div><h3>GIS &amp; Spatial Analysis</h3><p>Application of geospatial technologies, remote sensing and spatial methods for geographical research.</p><div class="telugu-small">GIS &amp; ప్రాదేశిక విశ్లేషణ</div></div>
+<div class="focus-card"><div class="focus-icon">〰</div><h3>River Hydrology &amp; Management</h3><p>Study of river systems, drainage networks, hydrological processes, water resources and river basin dynamics.</p><div class="telugu-small" lang="te">నదుల జలశాస్త్రం &amp; నిర్వహణ</div></div>
+<div class="focus-card"><div class="focus-icon">◈</div><h3>Earth Systems &amp; Geosciences</h3><p>Understanding geological structures, landforms, geomorphological processes and the evolution of the Earth's surface.</p><div class="telugu-small" lang="te">భూ వ్యవస్థలు &amp; భూ విజ్ఞాన శాస్త్రం</div></div>
+<div class="focus-card"><div class="focus-icon">♧</div><h3>Environmental Sciences</h3><p>Research on environmental systems, natural resources, ecological processes and human–environment interactions.</p><div class="telugu-small" lang="te">పర్యావరణ శాస్త్రం</div></div>
+<div class="focus-card"><div class="focus-icon">⌖</div><h3>GIS &amp; Spatial Analysis</h3><p>Application of geospatial technologies, remote sensing and spatial methods for geographical research.</p><div class="telugu-small" lang="te">GIS &amp; ప్రాదేశిక విశ్లేషణ</div></div>
 </div>
 </div>
 </section>
@@ -240,7 +241,7 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <p>Mallaiah Center for River &amp; Earth Sciences (MCRES) is an independent, non-governmental research initiative based in Hyderabad, Telangana, working across India. It is dedicated to the scientific exploration of river systems, earth processes, environmental systems and geographical patterns.</p>
 <p>MCRES aims to encourage research-oriented understanding of natural systems through field observations, scientific analysis, geospatial techniques and interdisciplinary approaches.</p>
 <p>Its research perspective brings together Geology, Geography and Environmental Sciences to examine the complex relationships between the Earth, water and human environments.</p>
-<p class="telugu-line telugu">మల్లయ్య నదులు &amp; భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం (MCRES) అనేది ఒక స్వతంత్ర, ప్రభుత్వేతర పరిశోధనా కార్యక్రమం.</p>
+<p class="telugu-line telugu" lang="te">మల్లయ్య నదులు మరియు భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం (MCRES) అనేది ఒక స్వతంత్ర, ప్రభుత్వేతర పరిశోధనా కార్యక్రమం.</p>
 <p><a href="/about/" class="btn">Read More About MCRES</a></p>
 </div>
 <div class="about-highlight">
@@ -269,7 +270,7 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <div class="initiative-code">MCRES-VTR-01</div>
 <p>A field-based geographical and environmental study of the Mella Duppalapally village tank, focusing on its hydrological characteristics, catchment area, drainage patterns, seasonal water variations and surrounding environmental context.</p>
 <p>The study seeks to document the spatial and physical characteristics of the tank system through field observations, geographical analysis and relevant scientific methods.</p>
-<p class="telugu-line telugu">మేళ్ళ దుప్పలపల్లి చెరువు భౌగోళిక, జలవిజ్ఞాన మరియు పర్యావరణ లక్షణాలపై క్షేత్రస్థాయి అధ్యయనం.</p>
+<p class="telugu-line telugu" lang="te">మేళ్ళ దుప్పలపల్లి చెరువు భౌగోళిక, జలవిజ్ఞాన మరియు పర్యావరణ లక్షణాలపై క్షేత్రస్థాయి అధ్యయనం.</p>
 </div>
 </div>
 </div>
@@ -280,20 +281,20 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <div class="container">
 <div class="founder-grid">
 <div class="founder-image">
-<img src="/founder.jpg" alt="Dr. Ramakrishna Manimadde, Founder and Director of MCRES">
+<img src="/founder.jpg" alt="Dr Ramakrishna Manimadde, Founder and Director of MCRES">
 <div class="founder-caption">
-<b>Dr. Ramakrishna Manimadde</b>
+<b>Dr Ramakrishna Manimadde</b>
 <span>FOUNDER &amp; DIRECTOR</span>
 </div>
 </div>
 <div class="founder-content">
 <div class="eyebrow">Leadership</div>
-<h2>Dr. Ramakrishna Manimadde</h2>
-<h3 class="telugu">డాక్టర్ రామకృష్ణ మనిమద్దె, వ్యవస్థాపకులు &amp; సంచాలకులు</h3>
+<h2>Dr Ramakrishna Manimadde</h2>
+<h3 class="telugu" lang="te">డాక్టర్ రామకృష్ణ మనిమద్దె, వ్యవస్థాపకులు &amp; సంచాలకులు</h3>
 <div class="role">FOUNDER &amp; DIRECTOR</div>
-<p>Dr. Ramakrishna Manimadde is an Earth Scientist and River Systems Researcher with academic backgrounds in Geology and Geography. His research interests include river systems, hydrology, geomorphology, environmental processes and geospatial analysis.</p>
+<p>Dr Ramakrishna Manimadde is an Earth Scientist and River Systems Researcher with academic backgrounds in Geology and Geography. His research interests include river systems, hydrology, geomorphology, environmental processes and geospatial analysis.</p>
 <p>Through MCRES, he seeks to develop an independent research platform for scientific exploration of rivers, landscapes and earth systems, with emphasis on field-based studies and geographical perspectives.</p>
-<p class="telugu">భూవిజ్ఞాన శాస్త్రం, భౌగోళిక శాస్త్రం మరియు నదీ వ్యవస్థల అధ్యయనంపై పరిశోధనా ఆసక్తితో MCRESను స్థాపించారు.</p>
+<p class="telugu" lang="te">భూవిజ్ఞాన శాస్త్రం, భౌగోళిక శాస్త్రం మరియు నదీ వ్యవస్థల అధ్యయనంపై పరిశోధనా ఆసక్తితో MCRESను స్థాపించారు.</p>
 <p><a href="/founder-director/" class="btn">View Profile</a></p>
 </div>
 </div>
@@ -307,8 +308,8 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <h2>RAMAKRISHNA ACADEMY</h2>
 <h3>RK EXAM PRO</h3>
 <div class="academy-tagline">Aspire. Achieve.</div>
-<p>RK EXAM PRO is an educational initiative of RAMAKRISHNA ACADEMY, founded and managed by Dr. Ramakrishna Manimadde. It focuses on online test series and examination practice for Telangana state-level competitive examinations, including TGPSC and other recruitment examinations.</p>
-<p class="telugu">తెలంగాణ రాష్ట్ర స్థాయి పోటీ పరీక్షలకు సిద్ధమయ్యే అభ్యర్థుల కోసం ఆన్‌లైన్ పరీక్షలు మరియు అభ్యాస కార్యక్రమాలను అందించే విద్యా వేదిక.</p>
+<p>RK EXAM PRO is an educational initiative of RAMAKRISHNA ACADEMY, founded and managed by Dr Ramakrishna Manimadde. It focuses on online test series and examination practice for Telangana state-level competitive examinations, including TGPSC and other recruitment examinations.</p>
+<p class="telugu" lang="te">తెలంగాణ రాష్ట్ర స్థాయి పోటీ పరీక్షలకు సిద్ధమయ్యే అభ్యర్థుల కోసం ఆన్‌లైన్ పరీక్షలు మరియు అభ్యాస కార్యక్రమాలను అందించే విద్యా వేదిక.</p>
 <a href="/rk-exam-pro/" class="btn">Visit RAMAKRISHNA ACADEMY</a>
 <p class="academy-note">RAMAKRISHNA ACADEMY is an independent educational initiative and is separate from MCRES research activities.</p>
 </div>
@@ -341,7 +342,7 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <div class="contact-card">
 <h3>Location</h3>
 <p>📍 Hyderabad, Telangana, India</p>
-<p class="telugu">హైదరాబాద్ కేంద్రంగా, దేశవ్యాప్త పరిశోధన</p>
+<p class="telugu" lang="te">హైదరాబాద్ కేంద్రంగా, దేశవ్యాప్త పరిశోధన</p>
 </div>
 <div class="contact-card">
 <h3>Research &amp; Enquiries</h3>
@@ -360,7 +361,7 @@ footer{background:#0b202a;color:var(--white);padding:45px 0 20px;border-top:5px 
 <div>
 <h3>Mallaiah Center for River &amp; Earth Sciences, India</h3>
 <p>Exploring Rivers • Decoding Earth • Advancing Science</p>
-<p class="telugu">మల్లయ్య నదులు &amp; భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం, ఇండియా</p>
+<p class="telugu" lang="te">మల్లయ్య నదులు మరియు భూ విజ్ఞాన శాస్త్రాల అధ్యయన కేంద్రం</p>
 <p>📍 Based in Hyderabad, Telangana | Working across India</p>
 </div>
 </div>
@@ -387,12 +388,14 @@ const navLinks=document.getElementById("navLinks");
 menuToggle.addEventListener("click",function(){
   const isOpen=navLinks.classList.toggle("active");
   menuToggle.setAttribute("aria-expanded",isOpen);
+  menuToggle.setAttribute("aria-label",isOpen?"Close navigation":"Open navigation");
   menuToggle.innerHTML=isOpen?"&times;":"&#9776;";
 });
 document.querySelectorAll("#navLinks a").forEach(function(link){
   link.addEventListener("click",function(){
     navLinks.classList.remove("active");
     menuToggle.setAttribute("aria-expanded","false");
+    menuToggle.setAttribute("aria-label","Open navigation");
     menuToggle.innerHTML="&#9776;";
   });
 });
