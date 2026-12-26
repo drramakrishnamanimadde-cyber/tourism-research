@@ -10,15 +10,15 @@
   "theme_color": "#5c0a20",
   "icons": [
     {
-      "src": "icon-512.png?v=3",
+      "src": "rk-exam-pro-logo.jpg?v=4",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/jpeg",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png?v=3",
+      "src": "rk-exam-pro-logo.jpg?v=4",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/jpeg",
       "purpose": "maskable"
     }
   ]
