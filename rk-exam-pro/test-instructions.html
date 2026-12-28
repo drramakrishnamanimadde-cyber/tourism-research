@@ -59,7 +59,7 @@ body{font-family:"Plus Jakarta Sans",sans-serif;background:#fff8ec;padding:14px;
 <div class="card">
 <h2>📋 Test Instructions</h2>
 <div class="testName" id="testName">Grand Test - 1</div>
-<div class="testMeta" id="testMeta">200 Questions • 200 Marks • Duration: 180 Minutes<br>Negative Marking: -0.25 for each wrong answer</div>
+<div class="testMeta" id="testMeta">150 Questions • 150 Marks • Duration: 150 Minutes<br>Negative Marking: లేదు</div>
 </div>
 
 <div class="info">
@@ -72,13 +72,13 @@ body{font-family:"Plus Jakarta Sans",sans-serif;background:#fff8ec;padding:14px;
 <li><b>ఒక్కో ప్రశ్నకు 4 Options</b> ఉంటాయి. సరైనది ఒక్కటే.</li>
 <li><b>Answer మార్చుకోవచ్చు</b> - Submit చేసే వరకు ఎన్నిసార్లైనా మార్చుకోవచ్చు.</li>
 <li><b>Skip చేయవచ్చు</b> - తర్వాత Question Palette నుండి మళ్ళీ రావచ్చు.</li>
-<li><b>Negative Marking</b> - తప్పు సమాధానానికి Marks తగ్గుతాయి. తెలియని ప్రశ్నలకు Guess చేయకండి.</li>
+<li id="negRule"><b>Negative Marking లేదు</b> - తప్పు సమాధానానికి Marks తగ్గవు. అన్ని ప్రశ్నలకు జవాబు పెట్టండి.</li>
 <li><b>పరీక్షా నియమాలు</b> - పరీక్ష సమయంలో ఇతర Tabs కు మారడం, Copy చేయడం వంటి చర్యలకు దూరంగా ఉండాలి.</li>
 </ol>
 <h3 style="margin-top:16px">Marking Scheme</h3>
 <ul id="markingList">
-<li>Correct Answer: <b>As per Question Paper</b></li>
-<li>Wrong Answer: <b>-0.25 Mark</b></li>
+<li>Correct Answer: <b>+1 Mark</b></li>
+<li>Wrong Answer: <b>0 Mark</b></li>
 <li>Not Attempted: <b>0 Mark</b></li>
 </ul>
 </div>
@@ -119,18 +119,21 @@ const p=new URLSearchParams(location.search);
 const rawId=p.get("id")||"";
 const examId=/^[A-Za-z0-9][A-Za-z0-9\-_]{0,79}$/.test(rawId) ? rawId : "";
 const tName=(p.get("test")||"Grand Test - 1").slice(0,100);
-const q=validInt(p.get("q"),200,1,1000);
-const marks=validInt(p.get("marks"),200,1,1000);
-const time=validInt(p.get("time"),180,1,600);
-const neg=validFloat(p.get("neg"),-0.25,-2,0);
+const q=validInt(p.get("q"),150,1,1000);
+const marks=validInt(p.get("marks"),150,1,1000);
+const time=validInt(p.get("time"),150,1,600);
+const neg=validFloat(p.get("neg"),0,-2,0);
 const perRaw=p.get("per");
 const per=perRaw===null?null:validFloat(perRaw,null,0.25,10);
 const invalidPer=perRaw!==null && per===null;
 const invalidMarking=per!==null && Math.abs(per*q-marks)>1e-9;
 const perText=per===null?"As per Question Paper":"+"+per+" Mark";
 document.getElementById("testName").textContent=tName;
-document.getElementById("testMeta").innerHTML=`${esc(String(q))} Questions • ${esc(String(marks))} Marks • Duration: ${esc(String(time))} Minutes<br>Negative Marking: ${esc(String(neg))} for each wrong answer`;
+document.getElementById("testMeta").innerHTML=`${esc(String(q))} Questions • ${esc(String(marks))} Marks • Duration: ${esc(String(time))} Minutes<br>`+(neg===0?"Negative Marking: లేదు":`Negative Marking: ${esc(String(neg))} for each wrong answer`);
 document.getElementById("markingList").innerHTML=`<li>Correct Answer: <b>${esc(perText)}</b></li><li>Wrong Answer: <b>${esc(String(neg))} Mark</b></li><li>Not Attempted: <b>0 Mark</b></li>`;
+if(neg!==0){
+document.getElementById("negRule").innerHTML="<b>Negative Marking</b> - తప్పు సమాధానానికి Marks తగ్గుతాయి. తెలియని ప్రశ్నలకు Guess చేయకండి.";
+}
 const agree=document.getElementById("agreeCheck");
 const startBtn=document.getElementById("startBtn");
 agree.addEventListener("change",()=>{ startBtn.disabled=!agree.checked; });
