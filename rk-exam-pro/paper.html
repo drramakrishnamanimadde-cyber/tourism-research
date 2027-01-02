@@ -55,8 +55,8 @@ body{font-family:"Plus Jakarta Sans",sans-serif;background:#fff8ec;color:#292524
 </div>
 
 <div class="title">
-<h1>Current Affairs Grand Test<br>February - 11</h1>
-<span>Current Affairs: 01 January 2027 to 10 January 2027<br>150 MCQ • No Negative Marking</span>
+<h1 id="testTitle"></h1>
+<span id="testSub"></span>
 </div>
 
 <div class="bar"><div id="barFill"></div></div>
@@ -89,7 +89,11 @@ body{font-family:"Plus Jakarta Sans",sans-serif;background:#fff8ec;color:#292524
 </div>
 </div>
 
+<script src="config.js"></script>
 <script>
+document.getElementById("testTitle").innerHTML=TEST_CONFIG.testName+"<br>"+TEST_CONFIG.testLabel;
+document.getElementById("testSub").innerHTML="Current Affairs: "+TEST_CONFIG.caFrom+" to "+TEST_CONFIG.caTo+"<br>"+TEST_CONFIG.questions+" MCQ • No Negative Marking";
+
 var questions=[
 {q:"Sample Question 1: ఇది design చూడటానికి మాత్రమే పెట్టిన sample question.",options:["Option A","Option B","Option C","Option D"],answer:0},
 {q:"Sample Question 2: అసలు questions Supabase నుండి వస్తాయి.",options:["Option A","Option B","Option C","Option D"],answer:1},
@@ -100,7 +104,8 @@ var questions=[
 var idx=0;
 var answers={};
 var marked={};
-var timeLeft=150*60;
+var timeLeft=TEST_CONFIG.durationMinutes*60;
+document.getElementById("timer").innerHTML=TEST_CONFIG.durationMinutes+":00";
 var timerInt=setInterval(function(){
 timeLeft--;
 var m=Math.floor(timeLeft/60);
