@@ -78,20 +78,20 @@ var id=params.get("id")||"gs";
 var month=parseInt(params.get("month")||"0",10);
 var c=courses[id]||courses["gs"];
 var content=document.getElementById("content");
-if(id==="current-affairs" && month>=1 && month<=12){
-var m=month-1;
-var next=(m+1)%12;
-var nextYear=(m===11)?2028:2027;
-var thirdDate=lastDay[next];
-document.title=months[m]+" 2027 Current Affairs - RK EXAM PRO";
+if(id==="current-affairs" && month>=2 && month<=13){
+var t=(month-1)%12;
+var testYear=(month===13)?2028:2027;
+var m=(t+11)%12;
+var contentYear=(t===0)?2027:testYear;
+document.title=months[t]+" "+testYear+" Tests - RK EXAM PRO";
 document.getElementById("backLink").href="course.html?id=current-affairs";
 document.getElementById("backLink").innerHTML="← Back to Current Affairs";
-document.getElementById("title").innerHTML=months[m]+" 2027<br>Current Affairs";
-document.getElementById("details").innerHTML="Tests in "+months[next]+" "+nextYear+" • FREE<br>3 Grand Tests • 150 MCQ Each";
-var periods=[[1,10,11],[11,20,21],[21,lastDay[m],thirdDate]];
+document.getElementById("title").innerHTML=months[t]+" "+testYear+" Tests";
+document.getElementById("details").innerHTML=months[m]+" "+contentYear+" Current Affairs • FREE<br>3 Grand Tests • 150 MCQ Each";
+var periods=[[1,10,11],[11,20,21],[21,lastDay[m],lastDay[t]]];
 var html="";
 for(var i=0;i<3;i++){
-html+='<div class="test"><div class="ic">📝</div><b>'+months[next]+' '+periods[i][2]+' Test</b><span>'+shortMonths[m]+' '+periods[i][0]+' - '+periods[i][1]+' Current Affairs<br>Grand Test • 150 MCQ • FREE</span><a class="pay" href="#" onclick="return false">Coming Soon</a></div>';
+html+='<div class="test"><div class="ic">📝</div><b>'+months[t]+' '+periods[i][2]+' Test</b><span>'+shortMonths[m]+' '+periods[i][0]+' - '+periods[i][1]+' Current Affairs<br>Grand Test • 150 MCQ • FREE</span><a class="pay" href="#" onclick="return false">Coming Soon</a></div>';
 }
 content.innerHTML=html;
 }else{
@@ -100,9 +100,11 @@ document.getElementById("title").innerHTML=c.title;
 document.getElementById("details").innerHTML=c.details;
 if(c.fee===0){
 var html2='<div class="fee-box"><div class="fee">FREE</div><div class="validity">No Fee • Open for All Students</div></div><div class="grid">';
-for(var j=0;j<12;j++){
-var nx=(j+1)%12;
-html2+='<div class="month"><div class="ic">📁</div><b>'+months[j]+' 2027<br>Current Affairs</b><span>Tests in '+months[nx]+'<br>'+shortMonths[nx]+' 11, 21, '+lastDay[nx]+'<br>3 Grand Tests • 150 MCQ</span><a class="open" href="course.html?id=current-affairs&month='+(j+1)+'">Open →</a></div>';
+for(var j=2;j<=13;j++){
+var tt=(j-1)%12;
+var yy=(j===13)?2028:2027;
+var mm=(tt+11)%12;
+html2+='<div class="month"><div class="ic">📁</div><b>'+months[tt]+'<br>'+yy+'</b><span>'+months[mm]+' Current Affairs<br>Tests: '+shortMonths[tt]+' 11, 21, '+lastDay[tt]+'<br>3 Grand Tests • 150 MCQ</span><a class="open" href="course.html?id=current-affairs&month='+j+'">Open →</a></div>';
 }
 html2+='</div>';
 content.innerHTML=html2;
