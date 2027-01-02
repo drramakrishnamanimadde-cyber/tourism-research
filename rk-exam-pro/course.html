@@ -22,11 +22,6 @@ h1{font-family:"Fraunces",serif;color:#7a0f2b;font-size:27px;text-align:center;m
 .fee-box .fee s{color:#a8a29e;font-size:17px}
 .fee-box .validity{color:#44403c;font-size:12px;font-weight:800;margin-top:4px}
 .pay{display:block;background:linear-gradient(180deg,#a3163f,#5c0a20);color:#fff;font-weight:900;font-size:15px;padding:13px;border-radius:99px;margin-top:14px}
-.note{color:#78716c;font-size:11px;font-weight:700;margin-top:9px;line-height:1.6}
-.locked{background:#fffdf7;border:1px solid #f3e2c7;border-radius:18px;text-align:center;padding:26px 14px;margin-top:16px}
-.locked .ic{width:64px;height:64px;margin:0 auto;background:#fef3c7;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px}
-.locked b{display:block;color:#7a0f2b;font-family:"Fraunces",serif;font-size:19px;margin:12px 0 6px}
-.locked span{color:#78716c;font-size:12px;font-weight:700;line-height:1.7}
 .nav{position:fixed;left:0;right:0;bottom:0;background:#5c0a20;display:flex;justify-content:space-around;padding:9px 0 11px;z-index:99}
 .nav a{color:#ffe9ae;font-size:11px;font-weight:800;text-align:center;padding:4px 12px;border-radius:12px}
 .nav a.on{background:#a3163f;color:#fff}
@@ -46,8 +41,6 @@ h1{font-family:"Fraunces",serif;color:#7a0f2b;font-size:27px;text-align:center;m
 <div class="sub" id="details"></div>
 
 <div class="fee-box" id="feeBox"></div>
-
-<div class="locked" id="lockedBox"></div>
 </div>
 
 <nav class="nav">
@@ -80,13 +73,10 @@ document.title=c.title+" - RK EXAM PRO";
 document.getElementById("title").innerHTML=c.title;
 document.getElementById("details").innerHTML=c.details;
 var feeBox=document.getElementById("feeBox");
-var lockedBox=document.getElementById("lockedBox");
 if(c.fee===0){
-feeBox.innerHTML='<div class="fee">FREE</div><div class="validity">No Fee • Open for All Students</div><a class="pay" href="#" onclick="return false">Coming Soon • FREE</a><div class="note">Starting from February 11, 2027</div>';
-lockedBox.innerHTML='<div class="ic">📝</div><b>Grand Tests Coming Soon</b><span>ప్రతి నెల 11, 21, 31 తేదీలలో<br>Announcement: February 11, 2027</span>';
+feeBox.innerHTML='<div class="fee">FREE</div><div class="validity">No Fee • Open for All Students</div><a class="pay" href="#" onclick="return false">Coming Soon • FREE</a>';
 }else{
-feeBox.innerHTML='<div class="fee">₹'+c.fee.toLocaleString("en-IN")+' <s>₹'+c.old.toLocaleString("en-IN")+'</s></div><div class="validity">'+c.validity+'</div><a class="pay" href="#" onclick="return false">🔒 Pay Fee &amp; Unlock Tests</a><div class="note">Fee pay చేసిన తర్వాత అన్ని tests open అవుతాయి.<br>Announcement: February 11, 2027</div>';
-lockedBox.innerHTML='<div class="ic">🔒</div><b>Tests Locked</b><span>Fee pay చేసిన తర్వాత tests open అవుతాయి.<br>Tests వివరాలు త్వరలో announcement చేస్తాము.</span>';
+feeBox.innerHTML='<div class="fee">₹'+c.fee.toLocaleString("en-IN")+' <s>₹'+c.old.toLocaleString("en-IN")+'</s></div><div class="validity">'+c.validity+'</div><a class="pay" href="#" onclick="return false">🔒 Pay Fee &amp; Unlock Tests</a>';
 }
 </script>
 </body>
